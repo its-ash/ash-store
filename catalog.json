@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-13T11:11:26Z",
+  "fetchedAt": "2026-12-13T11:12:15Z",
   "apps": [
     {
       "repo": "airscope",
@@ -890,15 +890,15 @@
         "listed": true
       },
       "release": {
-        "tag": "v1.0.3",
-        "notes": "**Full Changelog**: https://github.com/its-ash/shadow/compare/v1.0.2...v1.0.3",
-        "publishedAt": "2026-11-26T15:15:57Z",
-        "htmlUrl": "https://github.com/its-ash/shadow/releases/tag/v1.0.3",
+        "tag": "v1.0.4",
+        "notes": "**Full Changelog**: https://github.com/its-ash/shadow/compare/v1.0.3...v1.0.4",
+        "publishedAt": "2026-12-13T11:11:59Z",
+        "htmlUrl": "https://github.com/its-ash/shadow/releases/tag/v1.0.4",
         "apkName": "shadow.apk",
-        "apkUrl": "https://github.com/its-ash/shadow/releases/download/v1.0.3/shadow.apk",
-        "apkSize": 49277117,
-        "apkSha256": "0f720f30c654c479f904082fcfb21ef5d03f31fbe67cc9a8ab162ae56bdbbd41",
-        "sha256Url": "https://github.com/its-ash/shadow/releases/download/v1.0.3/shadow.apk.sha256"
+        "apkUrl": "https://github.com/its-ash/shadow/releases/download/v1.0.4/shadow.apk",
+        "apkSize": 18257475,
+        "apkSha256": "162b577e6267c205c202d8c74103c6784d451988ab5f66cbb881f71839305d3c",
+        "sha256Url": "https://github.com/its-ash/shadow/releases/download/v1.0.4/shadow.apk.sha256"
       }
     },
     {
