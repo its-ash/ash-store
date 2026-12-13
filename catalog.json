@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-13T10:49:23Z",
+  "fetchedAt": "2026-12-13T10:51:24Z",
   "apps": [
     {
       "repo": "airscope",
@@ -252,15 +252,15 @@
         "listed": true
       },
       "release": {
-        "tag": "v1.0.4",
-        "notes": "**Full Changelog**: https://github.com/its-ash/dash/compare/v1.0.3...v1.0.4",
-        "publishedAt": "2026-11-26T14:38:29Z",
-        "htmlUrl": "https://github.com/its-ash/dash/releases/tag/v1.0.4",
+        "tag": "v1.0.5",
+        "notes": "**Full Changelog**: https://github.com/its-ash/dash/compare/v1.0.4...v1.0.5",
+        "publishedAt": "2026-12-13T10:51:09Z",
+        "htmlUrl": "https://github.com/its-ash/dash/releases/tag/v1.0.5",
         "apkName": "dash.apk",
-        "apkUrl": "https://github.com/its-ash/dash/releases/download/v1.0.4/dash.apk",
-        "apkSize": 50299761,
-        "apkSha256": "3f10a86bd4d5085cb2fdf63df0f3fa03e52cf8db34e89ea80dbd03f794bdfc5d",
-        "sha256Url": "https://github.com/its-ash/dash/releases/download/v1.0.4/dash.apk.sha256"
+        "apkUrl": "https://github.com/its-ash/dash/releases/download/v1.0.5/dash.apk",
+        "apkSize": 18591991,
+        "apkSha256": "3f788a4e1657227eb74a3d62a75f123df5c9910d4e28367673b907c0fa9be735",
+        "sha256Url": "https://github.com/its-ash/dash/releases/download/v1.0.5/dash.apk.sha256"
       }
     },
     {
