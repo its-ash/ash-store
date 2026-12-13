@@ -20,8 +20,10 @@ class _NoNetwork extends CatalogService {
 
 class FakePackages implements PackageBridge {
   final versions = <String, InstalledVersion?>{};
-  final installs = <(String, String)>[];
+  final installs = <(String, String, String?)>[];
   bool allowed = true;
+  AutoUpdateConfig autoUpdate = const AutoUpdateConfig();
+  int autoUpdateRuns = 0;
   final _results = StreamController<InstallOutcome>.broadcast();
 
   void emit(InstallOutcome o) => _results.add(o);
@@ -35,14 +37,30 @@ class FakePackages implements PackageBridge {
   @override
   Future<void> openInstallSettings() async {}
   @override
-  Future<bool> install(String path, String package) async {
-    installs.add((path, package));
+  Future<bool> install(String path, String package, {String? sha256, String? appName}) async {
+    installs.add((path, package, sha256));
     return true;
   }
   @override
   Future<bool> launch(String package) async => true;
   @override
   Future<void> uninstall(String package) async {}
+  @override
+  Future<AutoUpdateConfig> autoUpdateConfig() async => autoUpdate;
+  @override
+  Future<AutoUpdateConfig> setAutoUpdateConfig({
+    required bool enabled,
+    required bool wifiOnly,
+    required bool chargingOnly,
+  }) async {
+    autoUpdate = autoUpdate.copyWith(enabled: enabled, wifiOnly: wifiOnly, chargingOnly: chargingOnly);
+    return autoUpdate;
+  }
+  @override
+  Future<bool> runAutoUpdateNow() async {
+    autoUpdateRuns++;
+    return true;
+  }
 }
 
 StoreApp app(
@@ -253,11 +271,18 @@ void main() {
       expect(find.text('Open'), findsOneWidget); // installed beta
     });
 
-    testWidgets('Settings ends with updates and developer groups', (tester) async {
+    testWidgets('Settings shows auto-updates controls and ends with updates and developer groups', (tester) async {
+      final fake = FakePackages();
+      Packages.bridge = fake;
       await pumpStore(tester, controllerWith(apps));
       await tester.tap(find.text('Settings').last);
       await step(tester);
       expect(find.text('Refresh app list'), findsOneWidget);
+      expect(find.text('Auto-update apps'), findsOneWidget);
+      expect(find.text('Wi-Fi only'), findsOneWidget);
+      await tester.tap(find.text('Only while charging'));
+      await step(tester);
+      expect(fake.autoUpdate.chargingOnly, isTrue);
       await tester.scrollUntilVisible(find.textContaining('Ashvini Jangid'), 300, scrollable: find.byType(Scrollable).last);
       expect(find.textContaining('Ashvini Jangid'), findsOneWidget);
     });

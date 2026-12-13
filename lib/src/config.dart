@@ -18,6 +18,9 @@ class StoreConfig {
 
   static const website = 'https://store.itsash.in/';
 
+  /// Pre-built static catalog on GitHub Pages (zero GitHub API rate limit).
+  static Uri catalogUri() => Uri.https('store.itsash.in', '/catalog.json');
+
   static Uri searchUri() => Uri.https('api.github.com', '/search/repositories', {
         'q': 'topic:$topic user:$owner fork:true',
         'per_page': '100',

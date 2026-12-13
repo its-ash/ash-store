@@ -95,7 +95,8 @@ Future<InstallResult> runInstall(BuildContext context, StoreApp app) async {
       context.showToast('${app.name} has no APK in its latest release yet.', status: UiStatus.warning);
     case InstallResult.failed:
       context.showToast(
-        'Download or install failed. If an older copy was signed with a different key, uninstall it first.',
+        store.lastInstallError ??
+            'Download or install failed. If an older copy was signed with a different key, uninstall it first.',
         title: 'Could not install ${app.name}',
         status: UiStatus.danger,
       );

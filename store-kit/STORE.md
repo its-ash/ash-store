@@ -5,15 +5,15 @@ has its own landing page with a download button, and ships with `make deploy`.
 
 ## How an app gets listed
 
-Ash Store (and the store website) builds its catalog from GitHub at runtime:
+Ash Store (and the store website) reads the pre-built static catalog at `https://store.itsash.in/catalog.json` (zero GitHub API rate limit, ETag-cached), generated from GitHub by `ash-store/tools/build_catalog.py` (and `.github/workflows/catalog.yml` every 6 hours + on `catalog-refresh` dispatch after `make deploy`). If `catalog.json` is unavailable, clients fall back to querying GitHub directly:
 
 1. **Find apps**: search repos owned by `its-ash` with the topic `ash-store`.
 2. **Read the manifest**: `store.json` at the root of the repo's default branch.
-3. **Find the APK**: the repo's latest GitHub release, asset `<id>.apk`
-   (falls back to any `.apk` asset).
+3. **Find the APK & checksum**: the repo's latest GitHub release, assets `<id>.apk`
+   (built single-ABI `--target-platform android-arm64`) and `<id>.apk.sha256`.
 
-No central list to edit. Tag a repo, add `store.json`, publish a release, and
-the app appears in the store.
+No central list to edit by hand. Tag a repo, add `store.json`, publish a release, and
+`catalog.json` picks up the app automatically.
 
 ## Every app repo has
 
@@ -69,12 +69,13 @@ make deploy = store-check → bump → build → release
 - `bump`: patch +1 and build number +1 in `pubspec.yaml` (`1.0.3+4` → `1.0.4+5`).
 - `build`: the app's own target.
 - `release`:
-  1. copies the APK to `dist/<id>.apk` and writes `dist/<id>.apk.sha256`;
-  2. commits everything (`git add -A`; message from `copilot` when available,
-     otherwise `release: vX.Y.Z`), tags `vX.Y.Z`, pushes `main` and the tag;
-  3. `gh release create vX.Y.Z dist/<id>.apk dist/<id>.apk.sha256 --generate-notes --latest`;
-  4. `store-meta`: adds the `ash-store`, `android` and `flutter` topics, sets the
-     homepage and description from `store.json`, and turns on GitHub Pages.
+  1. checks 16 KB page alignment (`zipalign -c -P 16 4`);
+  2. copies the APK to `dist/<id>.apk` and writes `dist/<id>.apk.sha256`;
+  3. commits everything (`git add -A`), tags `vX.Y.Z`, pushes `main` and the tag;
+  4. `gh release create vX.Y.Z dist/<id>.apk dist/<id>.apk.sha256 --generate-notes --latest`;
+  5. `store-meta`: adds the `ash-store`, `android` and `flutter` topics, sets the
+     homepage and description from `store.json`, and turns on GitHub Pages;
+  6. dispatches `catalog-refresh` to `its-ash/ash-store` to rebuild `catalog.json`.
 
 The stable download link for any app is:
 

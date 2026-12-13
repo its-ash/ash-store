@@ -72,9 +72,11 @@ class StoreRelease {
     this.apkName,
     this.apkUrl,
     this.apkSize,
+    this.apkSha256,
+    this.sha256Url,
   });
 
-  /// Picks `<id>.apk`, then any `.apk` asset.
+  /// Picks `<id>.apk`, then any `.apk` asset, plus its `.sha256` asset when present.
   factory StoreRelease.fromGitHub(Map<String, dynamic> j, String id) {
     final assets = (j['assets'] as List? ?? const []).cast<Map<String, dynamic>>();
     final apks = assets.where((a) => (a['name'] as String).toLowerCase().endsWith('.apk')).toList();
@@ -83,14 +85,21 @@ class StoreRelease {
       if (a['name'] == '$id.apk') apk = a;
     }
     apk ??= apks.isEmpty ? null : apks.first;
+    final apkName = apk?['name'] as String?;
+    final shaNames = {'$id.apk.sha256', if (apkName != null) '$apkName.sha256'};
+    Map<String, dynamic>? sha;
+    for (final a in assets) {
+      if (shaNames.contains(a['name'])) sha = a;
+    }
     return StoreRelease(
       tag: j['tag_name'] as String,
       notes: (j['body'] as String? ?? '').trim(),
       publishedAt: DateTime.tryParse(j['published_at'] as String? ?? '') ?? DateTime.now(),
       htmlUrl: j['html_url'] as String? ?? '',
-      apkName: apk?['name'] as String?,
+      apkName: apkName,
       apkUrl: apk?['browser_download_url'] as String?,
       apkSize: apk?['size'] as int?,
+      sha256Url: sha?['browser_download_url'] as String?,
     );
   }
 
@@ -102,6 +111,8 @@ class StoreRelease {
         apkName: j['apkName'] as String?,
         apkUrl: j['apkUrl'] as String?,
         apkSize: j['apkSize'] as int?,
+        apkSha256: j['apkSha256'] as String?,
+        sha256Url: j['sha256Url'] as String?,
       );
 
   final String tag;
@@ -111,6 +122,8 @@ class StoreRelease {
   final String? apkName;
   final String? apkUrl;
   final int? apkSize;
+  final String? apkSha256;
+  final String? sha256Url;
 
   String get version => tag.startsWith('v') ? tag.substring(1) : tag;
 
@@ -122,6 +135,8 @@ class StoreRelease {
         'apkName': apkName,
         'apkUrl': apkUrl,
         'apkSize': apkSize,
+        if (apkSha256 != null) 'apkSha256': apkSha256,
+        if (sha256Url != null) 'sha256Url': sha256Url,
       };
 }
 
@@ -187,6 +202,46 @@ class InstalledVersion {
   const InstalledVersion(this.name, this.code);
   final String name;
   final int code;
+}
+
+/// Background silent auto-update preferences and last run status.
+class AutoUpdateConfig {
+  const AutoUpdateConfig({
+    this.enabled = true,
+    this.wifiOnly = true,
+    this.chargingOnly = false,
+    this.lastRunAt,
+    this.lastUpdatedCount = 0,
+    this.lastError,
+  });
+
+  factory AutoUpdateConfig.fromMap(Map<String, Object?> m) {
+    final ts = (m['lastRunAt'] as num?)?.toInt() ?? 0;
+    return AutoUpdateConfig(
+      enabled: m['enabled'] as bool? ?? true,
+      wifiOnly: m['wifiOnly'] as bool? ?? true,
+      chargingOnly: m['chargingOnly'] as bool? ?? false,
+      lastRunAt: ts > 0 ? DateTime.fromMillisecondsSinceEpoch(ts) : null,
+      lastUpdatedCount: (m['lastUpdatedCount'] as num?)?.toInt() ?? 0,
+      lastError: m['lastError'] as String?,
+    );
+  }
+
+  final bool enabled;
+  final bool wifiOnly;
+  final bool chargingOnly;
+  final DateTime? lastRunAt;
+  final int lastUpdatedCount;
+  final String? lastError;
+
+  AutoUpdateConfig copyWith({bool? enabled, bool? wifiOnly, bool? chargingOnly}) => AutoUpdateConfig(
+        enabled: enabled ?? this.enabled,
+        wifiOnly: wifiOnly ?? this.wifiOnly,
+        chargingOnly: chargingOnly ?? this.chargingOnly,
+        lastRunAt: lastRunAt,
+        lastUpdatedCount: lastUpdatedCount,
+        lastError: lastError,
+      );
 }
 
 enum AppState { notInstalled, installed, updateAvailable, unavailable }

@@ -1,6 +1,7 @@
 import 'dart:async';
 import 'dart:io';
 
+import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';
 import 'package:http/http.dart' as http;
 import 'package:path_provider/path_provider.dart';
@@ -11,12 +12,14 @@ import 'packages.dart';
 
 enum InstallResult { started, needsPermission, unavailable, failed }
 
-/// App-wide state: the catalog, installed versions, the install permission
-/// and running downloads.
+/// App-wide state: the catalog, installed versions, the install permission,
+/// background auto-update settings, and running downloads.
 class StoreController extends ChangeNotifier with WidgetsBindingObserver {
   StoreController({CatalogService? service, http.Client? client})
       : _service = service ?? CatalogService(),
         _client = client ?? http.Client();
+
+  static final _hex64 = RegExp(r'\b([0-9a-fA-F]{64})\b');
 
   final CatalogService _service;
   final http.Client _client;
@@ -27,11 +30,17 @@ class StoreController extends ChangeNotifier with WidgetsBindingObserver {
   /// Set when there is no catalog at all to show.
   String? error;
 
+  /// Last verification or download error from [install], shown in a toast.
+  String? lastInstallError;
+
   /// Installed version per package id. Missing or null means not installed.
   final Map<String, InstalledVersion?> installed = {};
 
   /// Whether Android lets the store install apps ("Install unknown apps").
   bool canInstall = true;
+
+  /// Background WorkManager silent auto-update settings and last run status.
+  AutoUpdateConfig autoUpdate = const AutoUpdateConfig();
 
   /// Download progress per app id: 0..1, or null while the size is unknown.
   final Map<String, double?> downloads = {};
@@ -113,6 +122,7 @@ class StoreController extends ChangeNotifier with WidgetsBindingObserver {
   Future<void> refreshInstalled() async {
     try {
       canInstall = await Packages.canInstall();
+      autoUpdate = await Packages.autoUpdateConfig();
       for (final app in apps) {
         installed[app.package] = await Packages.installed(app.package);
       }
@@ -120,6 +130,28 @@ class StoreController extends ChangeNotifier with WidgetsBindingObserver {
       // Not on Android (tests, desktop): treat everything as not installed.
     }
     notifyListeners();
+  }
+
+  Future<void> setAutoUpdate({bool? enabled, bool? wifiOnly, bool? chargingOnly}) async {
+    final next = autoUpdate.copyWith(enabled: enabled, wifiOnly: wifiOnly, chargingOnly: chargingOnly);
+    autoUpdate = next;
+    notifyListeners();
+    try {
+      autoUpdate = await Packages.setAutoUpdateConfig(
+        enabled: next.enabled,
+        wifiOnly: next.wifiOnly,
+        chargingOnly: next.chargingOnly,
+      );
+      notifyListeners();
+    } catch (_) {}
+  }
+
+  Future<bool> runAutoUpdateNow() async {
+    try {
+      return await Packages.runAutoUpdateNow();
+    } catch (_) {
+      return false;
+    }
   }
 
   AppState stateOf(StoreApp app) {
@@ -138,15 +170,13 @@ class StoreController extends ChangeNotifier with WidgetsBindingObserver {
 
   bool isInstalling(StoreApp app) => installing.contains(app.id);
 
-  /// Downloads the latest APK and installs it with a PackageInstaller session
-  /// (no dialog for updates on Android 12+, one confirm for a first install).
-  /// The final result arrives later through [outcomes]. Returns
-  /// [InstallResult.needsPermission] when "Install unknown apps" is off; the
-  /// install then continues by itself once the user turns it on.
+  /// Downloads the latest APK, resolves its SHA-256 digest, verifies signature +
+  /// checksum in native Kotlin, and installs via a PackageInstaller session.
   Future<InstallResult> install(StoreApp app) async {
     final release = app.release;
     if (release?.apkUrl == null) return InstallResult.unavailable;
     if (isDownloading(app) || isInstalling(app)) return InstallResult.started;
+    lastInstallError = null;
     try {
       canInstall = await Packages.canInstall();
     } catch (_) {}
@@ -159,15 +189,24 @@ class StoreController extends ChangeNotifier with WidgetsBindingObserver {
     downloads[app.id] = null;
     notifyListeners();
     try {
-      final file = await _download(app, release!);
+      final (file, sha256) = await (_download(app, release!), _resolveSha256(release)).wait;
       downloads.remove(app.id);
       installing.add(app.id);
       notifyListeners();
-      if (await Packages.install(file.path, app.package)) return InstallResult.started;
+      if (await Packages.install(file.path, app.package, sha256: sha256, appName: app.name)) {
+        return InstallResult.started;
+      }
       installing.remove(app.id);
       notifyListeners();
       return InstallResult.failed;
-    } catch (_) {
+    } on PlatformException catch (e) {
+      lastInstallError = e.message;
+      downloads.remove(app.id);
+      installing.remove(app.id);
+      notifyListeners();
+      return InstallResult.failed;
+    } catch (e) {
+      lastInstallError = e is HttpException ? e.message : null;
       downloads.remove(app.id);
       installing.remove(app.id);
       notifyListeners();
@@ -176,6 +215,20 @@ class StoreController extends ChangeNotifier with WidgetsBindingObserver {
   }
 
   void cancelPending() => _pending = null;
+
+  Future<String?> _resolveSha256(StoreRelease release) async {
+    final embedded = release.apkSha256?.trim();
+    if (embedded != null && _hex64.hasMatch(embedded)) return _hex64.firstMatch(embedded)!.group(1)!.toLowerCase();
+    final url = release.sha256Url;
+    if (url == null || !url.startsWith('https://')) return null;
+    try {
+      final res = await _client.get(Uri.parse(url)).timeout(const Duration(seconds: 10));
+      if (res.statusCode != 200) return null;
+      return _hex64.firstMatch(res.body)?.group(1)?.toLowerCase();
+    } catch (_) {
+      return null;
+    }
+  }
 
   Future<File> _download(StoreApp app, StoreRelease release) async {
     final dir = Directory('${(await getTemporaryDirectory()).path}/apks');

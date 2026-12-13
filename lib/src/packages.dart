@@ -20,11 +20,20 @@ abstract class PackageBridge {
   Future<bool> canInstall();
   Future<void> openInstallSettings();
 
-  /// Streams the APK at [path] into a PackageInstaller session and commits it.
-  /// Returns false if it could not be started. The final result arrives on [results].
-  Future<bool> install(String path, String package);
+  /// Verifies (SHA-256 + signing key + package) and streams the APK at [path]
+  /// into a PackageInstaller session. Returns false if it could not be started.
+  /// Throws [PlatformException] with code `verify_failed` on integrity errors.
+  Future<bool> install(String path, String package, {String? sha256, String? appName});
   Future<bool> launch(String package);
   Future<void> uninstall(String package);
+
+  Future<AutoUpdateConfig> autoUpdateConfig();
+  Future<AutoUpdateConfig> setAutoUpdateConfig({
+    required bool enabled,
+    required bool wifiOnly,
+    required bool chargingOnly,
+  });
+  Future<bool> runAutoUpdateNow();
 
   /// Install outcomes (success or failure) pushed from the platform.
   Stream<InstallOutcome> get results;
@@ -64,8 +73,14 @@ class MethodChannelPackages implements PackageBridge {
   Future<void> openInstallSettings() => _channel.invokeMethod('openInstallSettings');
 
   @override
-  Future<bool> install(String path, String package) async =>
-      await _channel.invokeMethod<bool>('install', {'path': path, 'package': package}) ?? false;
+  Future<bool> install(String path, String package, {String? sha256, String? appName}) async =>
+      await _channel.invokeMethod<bool>('install', {
+        'path': path,
+        'package': package,
+        'sha256': ?sha256,
+        'appName': ?appName,
+      }) ??
+      false;
 
   @override
   Future<bool> launch(String package) async =>
@@ -73,6 +88,31 @@ class MethodChannelPackages implements PackageBridge {
 
   @override
   Future<void> uninstall(String package) => _channel.invokeMethod('uninstall', {'package': package});
+
+  @override
+  Future<AutoUpdateConfig> autoUpdateConfig() async {
+    final m = await _channel.invokeMapMethod<String, Object?>('getAutoUpdateConfig');
+    return m == null ? const AutoUpdateConfig() : AutoUpdateConfig.fromMap(m);
+  }
+
+  @override
+  Future<AutoUpdateConfig> setAutoUpdateConfig({
+    required bool enabled,
+    required bool wifiOnly,
+    required bool chargingOnly,
+  }) async {
+    final m = await _channel.invokeMapMethod<String, Object?>('setAutoUpdateConfig', {
+      'enabled': enabled,
+      'wifiOnly': wifiOnly,
+      'chargingOnly': chargingOnly,
+    });
+    return m == null
+        ? AutoUpdateConfig(enabled: enabled, wifiOnly: wifiOnly, chargingOnly: chargingOnly)
+        : AutoUpdateConfig.fromMap(m);
+  }
+
+  @override
+  Future<bool> runAutoUpdateNow() async => await _channel.invokeMethod<bool>('runAutoUpdateNow') ?? false;
 }
 
 /// Static entry point used by the app. Swap [bridge] in tests.
@@ -91,12 +131,24 @@ class Packages {
 
   static Future<void> openInstallSettings() => bridge.openInstallSettings();
 
-  /// Installs an APK from `<cache>/apks/` through a PackageInstaller session.
-  static Future<bool> install(String path, String package) => bridge.install(path, package);
+  /// Verifies and installs an APK from `<cache>/apks/` through a PackageInstaller session.
+  static Future<bool> install(String path, String package, {String? sha256, String? appName}) =>
+      bridge.install(path, package, sha256: sha256, appName: appName);
 
   static Future<bool> launch(String package) => bridge.launch(package);
 
   static Future<void> uninstall(String package) => bridge.uninstall(package);
+
+  static Future<AutoUpdateConfig> autoUpdateConfig() => bridge.autoUpdateConfig();
+
+  static Future<AutoUpdateConfig> setAutoUpdateConfig({
+    required bool enabled,
+    required bool wifiOnly,
+    required bool chargingOnly,
+  }) =>
+      bridge.setAutoUpdateConfig(enabled: enabled, wifiOnly: wifiOnly, chargingOnly: chargingOnly);
+
+  static Future<bool> runAutoUpdateNow() => bridge.runAutoUpdateNow();
 
   static Stream<InstallOutcome> get results => bridge.results;
 }

@@ -44,4 +44,6 @@ flutter {
 dependencies {
     // FileProvider, used to hand downloaded APKs to the system installer.
     implementation("androidx.core:core-ktx:1.13.1")
+    // Periodic silent background updates on Wi-Fi.
+    implementation("androidx.work:work-runtime-ktx:2.11.2")
 }

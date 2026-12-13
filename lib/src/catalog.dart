@@ -39,20 +39,24 @@ class CatalogException implements Exception {
   String toString() => message;
 }
 
-/// Builds the catalog from GitHub: repos with the store topic, their
-/// `store.json`, and their latest release. Keeps a copy on disk.
+/// Builds the catalog from the static `https://store.itsash.in/catalog.json`
+/// manifest (ETag-cached, zero GitHub API quota), falling back to live GitHub
+/// search when the static catalog is unavailable. Keeps a copy on disk.
 class CatalogService {
-  CatalogService({http.Client? client}) : _client = client ?? http.Client();
+  CatalogService({http.Client? client, this.useStaticCatalog = true}) : _client = client ?? http.Client();
 
   final http.Client _client;
+  final bool useStaticCatalog;
+
   static const _headers = {
     'Accept': 'application/vnd.github+json',
     'X-GitHub-Api-Version': '2022-11-28',
     'User-Agent': 'ash-store',
   };
 
-  Future<File> _cacheFile() async =>
-      File('${(await getApplicationSupportDirectory()).path}/catalog.json');
+  Future<File> _cacheFile() async => File('${(await getApplicationSupportDirectory()).path}/catalog.json');
+
+  Future<File> _etagFile() async => File('${(await getApplicationSupportDirectory()).path}/catalog.etag');
 
   Future<Catalog?> cached() async {
     try {
@@ -70,7 +74,7 @@ class CatalogService {
     final cache = await cached();
     if (!force && cache != null && cache.isFresh) return cache;
     try {
-      final fresh = await fetch();
+      final fresh = await fetch(cached: cache);
       await (await _cacheFile()).writeAsString(jsonEncode(fresh.toJson()));
       return fresh;
     } catch (e) {
@@ -79,7 +83,48 @@ class CatalogService {
     }
   }
 
-  Future<Catalog> fetch() async {
+  Future<Catalog> fetch({Catalog? cached}) async {
+    if (useStaticCatalog) {
+      final fromStatic = await _fetchStatic(cached: cached);
+      if (fromStatic != null) return fromStatic;
+    }
+    return _fetchFromGitHub();
+  }
+
+  Future<Catalog?> _fetchStatic({Catalog? cached}) async {
+    try {
+      final headers = <String, String>{'Accept': 'application/json', 'User-Agent': 'ash-store'};
+      String? savedEtag;
+      if (cached != null) {
+        try {
+          final f = await _etagFile();
+          if (await f.exists()) {
+            savedEtag = (await f.readAsString()).trim();
+            if (savedEtag.isNotEmpty) headers['If-None-Match'] = savedEtag;
+          }
+        } catch (_) {}
+      }
+      final res = await _client.get(StoreConfig.catalogUri(), headers: headers);
+      if (res.statusCode == 304 && cached != null) {
+        return Catalog(cached.apps, DateTime.now());
+      }
+      if (res.statusCode != 200) return null;
+      final parsed = Catalog.fromJson(jsonDecode(res.body) as Map<String, dynamic>);
+      final listed = parsed.apps.where((a) => a.manifest.listed).toList()
+        ..sort((a, b) => a.name.toLowerCase().compareTo(b.name.toLowerCase()));
+      final etag = res.headers['etag']?.trim();
+      if (etag != null && etag.isNotEmpty) {
+        try {
+          await (await _etagFile()).writeAsString(etag);
+        } catch (_) {}
+      }
+      return Catalog(listed, DateTime.now());
+    } catch (_) {
+      return null;
+    }
+  }
+
+  Future<Catalog> _fetchFromGitHub() async {
     final res = await _client.get(StoreConfig.searchUri(), headers: _headers);
     _check(res);
     final items = ((jsonDecode(res.body) as Map)['items'] as List).cast<Map<String, dynamic>>();

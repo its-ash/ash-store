@@ -1,0 +1,1185 @@
+{
+  "schemaVersion": 1,
+  "fetchedAt": "2026-12-13T10:30:57Z",
+  "apps": [
+    {
+      "repo": "airscope",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/airscope",
+      "stars": 0,
+      "manifest": {
+        "id": "airscope",
+        "name": "Airscope",
+        "package": "com.itsash.airscope",
+        "tagline": "Wi-Fi analyzer: nearby networks, channel graphs, live signal and a dead-zone walk test.",
+        "description": "Airscope shows every Wi-Fi network around you with band, channel, signal strength, security and Wi-Fi standard. See how crowded each channel is, get a best-channel recommendation for your router, watch your connection live, and walk through your home to find weak spots. Everything runs on your phone, with no ads and no tracking.",
+        "category": "Tools",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://airscope.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.3",
+        "notes": "**Full Changelog**: https://github.com/its-ash/airscope/compare/v1.0.2...v1.0.3",
+        "publishedAt": "2026-11-26T14:29:29Z",
+        "htmlUrl": "https://github.com/its-ash/airscope/releases/tag/v1.0.3",
+        "apkName": "airscope.apk",
+        "apkUrl": "https://github.com/its-ash/airscope/releases/download/v1.0.3/airscope.apk",
+        "apkSize": 52475965,
+        "apkSha256": "28a5fd97bc4cca004eaf954b3d96039cc5ff20a03be28e5bf3f8850ea218ae99",
+        "sha256Url": "https://github.com/its-ash/airscope/releases/download/v1.0.3/airscope.apk.sha256"
+      }
+    },
+    {
+      "repo": "ash-store",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/ash-store",
+      "stars": 0,
+      "manifest": {
+        "id": "ash-store",
+        "name": "Ash Store",
+        "package": "com.itsash.store",
+        "tagline": "Install and update every its-ash Android app in one place.",
+        "description": "Ash Store lists every its-ash Android app, straight from GitHub releases. Install an app with one tap, see when an update is out, and update it in place. No account and no tracking: the store reads public GitHub data and downloads the APK the app's own repo published.",
+        "category": "Tools",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://store.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.7",
+        "notes": "**Full Changelog**: https://github.com/its-ash/ash-store/compare/v1.0.6...v1.0.7",
+        "publishedAt": "2026-11-26T14:30:46Z",
+        "htmlUrl": "https://github.com/its-ash/ash-store/releases/tag/v1.0.7",
+        "apkName": "ash-store.apk",
+        "apkUrl": "https://github.com/its-ash/ash-store/releases/download/v1.0.7/ash-store.apk",
+        "apkSize": 54540166,
+        "apkSha256": "c89cb519a50f072edcf4a0dbb1c63e90c62415c3ce40584d08cbf83e1f894173",
+        "sha256Url": "https://github.com/its-ash/ash-store/releases/download/v1.0.7/ash-store.apk.sha256"
+      }
+    },
+    {
+      "repo": "batterly",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/batterly",
+      "stars": 0,
+      "manifest": {
+        "id": "batterly",
+        "name": "Batterly",
+        "package": "com.itsash.batterly",
+        "tagline": "Live charging watts and amps, battery drain history and a charge alarm.",
+        "description": "Batterly shows what your battery is really doing. See the live charging current in mA, voltage, power in watts, temperature, charger type, health and the time to full. A background monitor logs your battery every minute for seven days, so you can see which hours drain the most, how much the screen costs you, and how each charge session went: start and end level, duration, average and peak watts. Set a charge limit and get an alarm when the battery reaches it. Batterly also measures your battery's real capacity to show its health, counts charge cycles, shows the battery of your Bluetooth earbuds and watch, and puts the percent or live watts in the status bar and on three home-screen widgets. Everything stays on your phone.",
+        "category": "Utilities",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://batterly.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.6",
+        "notes": "**Full Changelog**: https://github.com/its-ash/batterly/compare/v1.0.5...v1.0.6",
+        "publishedAt": "2026-11-26T14:32:00Z",
+        "htmlUrl": "https://github.com/its-ash/batterly/releases/tag/v1.0.6",
+        "apkName": "batterly.apk",
+        "apkUrl": "https://github.com/its-ash/batterly/releases/download/v1.0.6/batterly.apk",
+        "apkSize": 50034081,
+        "apkSha256": "3ac56653f9fa230f1e144bebfb28d6b4849da72dbe92de34e5dcd1483ac3b096",
+        "sha256Url": "https://github.com/its-ash/batterly/releases/download/v1.0.6/batterly.apk.sha256"
+      }
+    },
+    {
+      "repo": "bolo",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/bolo",
+      "stars": 0,
+      "manifest": {
+        "id": "bolo",
+        "name": "Bolo",
+        "package": "com.itsash.bolo",
+        "tagline": "Speak and it becomes searchable text. Voice notes in English and Hindi, on your phone.",
+        "description": "Bolo turns your voice into notes you can search. Tap the big button and talk: your words appear as text while you speak, using the speech recognizer on your phone, offline when a speech pack is installed. It keeps listening through pauses, so you can dictate a long note. Pick English (India), Hindi or your device language. Where the phone allows it, Bolo also keeps the audio so you can play it back. Search across every transcript, edit mistakes, pin important notes, and share the text or the audio. No account, nothing uploaded.",
+        "category": "Productivity",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://bolo.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.2",
+        "notes": "**Full Changelog**: https://github.com/its-ash/bolo/compare/v1.0.1...v1.0.2",
+        "publishedAt": "2026-11-26T14:33:17Z",
+        "htmlUrl": "https://github.com/its-ash/bolo/releases/tag/v1.0.2",
+        "apkName": "bolo.apk",
+        "apkUrl": "https://github.com/its-ash/bolo/releases/download/v1.0.2/bolo.apk",
+        "apkSize": 52354289,
+        "apkSha256": "932491e69e52d3977f7d3a3d79f0ad6cbc190f11a8eec0e8263156deb29cbd75",
+        "sha256Url": "https://github.com/its-ash/bolo/releases/download/v1.0.2/bolo.apk.sha256"
+      }
+    },
+    {
+      "repo": "card",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/card",
+      "stars": 0,
+      "manifest": {
+        "id": "card",
+        "name": "Card",
+        "package": "com.itsash.card",
+        "tagline": "Offline encrypted wallet for credit cards, Aadhaar, and PAN with on-device OCR & 55 bank designs.",
+        "description": "Card is an offline, fingerprint-locked Android wallet for your credit cards, debit cards, Aadhaar, and PAN cards. Scan any card with your camera to auto-read the number, expiry, holder name, and official bank card image on-device, confirm before saving, and keep encrypted front and back photos inside the app. Scroll effortlessly through all your cards in a 3D cylindrical vertical roll with an A–Z alphabet rail or Wallet stack view, search instantly, copy numbers with sensitive clipboard auto-clear, and back up with passphrase-encrypted .cardvault files. No account, no cloud, no tracking.",
+        "category": "Security",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://card.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.1",
+        "notes": "**Full Changelog**: https://github.com/its-ash/card/commits/v1.0.1",
+        "publishedAt": "2026-12-02T13:05:06Z",
+        "htmlUrl": "https://github.com/its-ash/card/releases/tag/v1.0.1",
+        "apkName": "card.apk",
+        "apkUrl": "https://github.com/its-ash/card/releases/download/v1.0.1/card.apk",
+        "apkSize": 94355159,
+        "apkSha256": "2b48e8714e6b67b274ef7c5863ad397dbc0b31c97db66f3230bd0aeb1fc9c9a1",
+        "sha256Url": "https://github.com/its-ash/card/releases/download/v1.0.1/card.apk.sha256"
+      }
+    },
+    {
+      "repo": "clicker",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/clicker",
+      "stars": 0,
+      "manifest": {
+        "id": "clicker",
+        "name": "Clicker",
+        "package": "com.itsash.clicker",
+        "tagline": "Your phone as a Bluetooth keyboard, touchpad and presentation remote.",
+        "description": "Clicker turns your phone into a wireless keyboard, mouse and slide clicker for a laptop, tablet or smart TV. Nothing to install on the other side: pair over Bluetooth like any keyboard. Use the touchpad with tap, right-click and two-finger scroll, type with your phone keyboard, flip slides with big Next and Previous buttons or the volume keys, and control media and volume. It reconnects to your last device by itself. Needs Android 9 or newer and a phone that supports Bluetooth HID device mode.",
+        "category": "Tools",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://clicker.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.3",
+        "notes": "**Full Changelog**: https://github.com/its-ash/clicker/compare/v1.0.2...v1.0.3",
+        "publishedAt": "2026-11-26T14:34:28Z",
+        "htmlUrl": "https://github.com/its-ash/clicker/releases/tag/v1.0.3",
+        "apkName": "clicker.apk",
+        "apkUrl": "https://github.com/its-ash/clicker/releases/download/v1.0.3/clicker.apk",
+        "apkSize": 53252709,
+        "apkSha256": "f7b2a90010dd74d65839c730e555d8c9cec20fa62d44beb38d5986f5ee2d7f28",
+        "sha256Url": "https://github.com/its-ash/clicker/releases/download/v1.0.3/clicker.apk.sha256"
+      }
+    },
+    {
+      "repo": "clipcode",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/clipcode",
+      "stars": 0,
+      "manifest": {
+        "id": "clipcode",
+        "name": "Clipcode",
+        "package": "com.itsash.clipotp.clipotp",
+        "tagline": "One-tap copy for OTP codes from SMS and notifications.",
+        "description": "Clipcode spots one-time codes in incoming SMS and notifications and shows a small floating pill so you can copy the code with one tap. Everything happens on your phone: no network calls and no telemetry. Code history is kept for 24 hours only.",
+        "category": "Utilities",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://clipcode.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.7",
+        "notes": "**Full Changelog**: https://github.com/its-ash/clipcode/compare/v1.0.6...v1.0.7",
+        "publishedAt": "2026-11-26T14:35:55Z",
+        "htmlUrl": "https://github.com/its-ash/clipcode/releases/tag/v1.0.7",
+        "apkName": "clipcode.apk",
+        "apkUrl": "https://github.com/its-ash/clipcode/releases/download/v1.0.7/clipcode.apk",
+        "apkSize": 52782197,
+        "apkSha256": "82531a74fed6075d9ffca73361d9aeeea5ae7e7620133951aec6409cf4759af2",
+        "sha256Url": "https://github.com/its-ash/clipcode/releases/download/v1.0.7/clipcode.apk.sha256"
+      }
+    },
+    {
+      "repo": "countdown",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/countdown",
+      "stars": 0,
+      "manifest": {
+        "id": "countdown",
+        "name": "Countdown",
+        "package": "com.itsash.countdown",
+        "tagline": "Count down to birthdays, trips and big days. Days left on your home screen.",
+        "description": "Countdown keeps the dates that matter in one list, sorted by what is coming first. Each event has a title, an emoji, a color, a date and an optional time. Mark it as yearly for birthdays and anniversaries and it rolls over by itself. See the days or hours left in big numbers, a progress bar from the day you added it, and a live days, hours, minutes and seconds clock on the detail page. Dates in the past show how many days have gone by. Get a notification on the day and, if you like, a few days before. Add a small widget for one event or a larger widget with your next events. They refresh at midnight. Everything works offline and stays on your phone.",
+        "category": "Productivity",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://countdown.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.2",
+        "notes": "**Full Changelog**: https://github.com/its-ash/countdown/compare/v1.0.1...v1.0.2",
+        "publishedAt": "2026-11-26T14:37:09Z",
+        "htmlUrl": "https://github.com/its-ash/countdown/releases/tag/v1.0.2",
+        "apkName": "countdown.apk",
+        "apkUrl": "https://github.com/its-ash/countdown/releases/download/v1.0.2/countdown.apk",
+        "apkSize": 53408465,
+        "apkSha256": "e72a4c0b97f1d86f5dc024d98ef71d23c552d5dc538c8ea81ecb86595a854d8e",
+        "sha256Url": "https://github.com/its-ash/countdown/releases/download/v1.0.2/countdown.apk.sha256"
+      }
+    },
+    {
+      "repo": "dash",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/dash",
+      "stars": 0,
+      "manifest": {
+        "id": "dash",
+        "name": "Dash",
+        "package": "com.itsash.dash",
+        "tagline": "Offline GPS speedometer with a windshield HUD, speed limit alert and trip log.",
+        "description": "Dash is a GPS speedometer for car, bike, cycling and walking. See your speed as big digits or an analog gauge, switch between km/h, mph and knots, and flip to a mirrored HUD that reflects in the windshield. Set a speed limit and get a beep and vibration when you go over. Record trips with the screen off, see each route and speed chart, export GPX and keep an odometer. Everything runs on your phone, with no maps, ads or tracking.",
+        "category": "Travel",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://dash.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.4",
+        "notes": "**Full Changelog**: https://github.com/its-ash/dash/compare/v1.0.3...v1.0.4",
+        "publishedAt": "2026-11-26T14:38:29Z",
+        "htmlUrl": "https://github.com/its-ash/dash/releases/tag/v1.0.4",
+        "apkName": "dash.apk",
+        "apkUrl": "https://github.com/its-ash/dash/releases/download/v1.0.4/dash.apk",
+        "apkSize": 50299761,
+        "apkSha256": "3f10a86bd4d5085cb2fdf63df0f3fa03e52cf8db34e89ea80dbd03f794bdfc5d",
+        "sha256Url": "https://github.com/its-ash/dash/releases/download/v1.0.4/dash.apk.sha256"
+      }
+    },
+    {
+      "repo": "filedrop",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/filedrop",
+      "stars": 0,
+      "manifest": {
+        "id": "filedrop",
+        "name": "FileDrop",
+        "package": "com.itsash.filedrop",
+        "tagline": "Send files to nearby phones without the internet.",
+        "description": "FileDrop moves files straight between nearby Android devices over Wi-Fi. Devices on the same network find each other by themselves; with no network, FileDrop sets up a direct Wi-Fi Direct link. Transfers stream from disk, resume if interrupted and are checked with SHA-256. No cloud, no account.",
+        "category": "Tools",
+        "icon": "flutter/assets/icon/logo-1024.png",
+        "homepage": "https://filedrop.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v0.1.7",
+        "notes": "**Full Changelog**: https://github.com/its-ash/filedrop/compare/v0.1.6...v0.1.7",
+        "publishedAt": "2026-11-26T14:43:20Z",
+        "htmlUrl": "https://github.com/its-ash/filedrop/releases/tag/v0.1.7",
+        "apkName": "filedrop.apk",
+        "apkUrl": "https://github.com/its-ash/filedrop/releases/download/v0.1.7/filedrop.apk",
+        "apkSize": 77296192,
+        "apkSha256": "d44270acacbcefc818002a4d97dc0983e009d6fc8828a24dc41b6d845c46469e",
+        "sha256Url": "https://github.com/its-ash/filedrop/releases/download/v0.1.7/filedrop.apk.sha256"
+      }
+    },
+    {
+      "repo": "flick",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/flick",
+      "stars": 0,
+      "manifest": {
+        "id": "flick",
+        "name": "Flick",
+        "package": "com.itsash.flick",
+        "tagline": "Phone gestures that work in the background: chop twice for light, twist for camera.",
+        "description": "Flick listens to your phone's motion sensors in the background and turns gestures into actions. Chop twice like on a Motorola phone for the flashlight, twist twice for the camera, pick up or wave over the phone to light the screen, and flip it face down for Do Not Disturb. Choose what each gesture does, set the sensitivity, and switch it all on or off from a Quick Settings tile. Everything runs on your phone.",
+        "category": "Utilities",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://flick.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.9",
+        "notes": "**Full Changelog**: https://github.com/its-ash/flick/compare/v1.0.8...v1.0.9",
+        "publishedAt": "2026-12-08T05:14:55Z",
+        "htmlUrl": "https://github.com/its-ash/flick/releases/tag/v1.0.9",
+        "apkName": "flick.apk",
+        "apkUrl": "https://github.com/its-ash/flick/releases/download/v1.0.9/flick.apk",
+        "apkSize": 49803109,
+        "apkSha256": "a4364d14581e2f4db4de5a71b817cb9e787cef09c65678d6c689164d608cc337",
+        "sha256Url": "https://github.com/its-ash/flick/releases/download/v1.0.9/flick.apk.sha256"
+      }
+    },
+    {
+      "repo": "hastrekha",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/hastrekha",
+      "stars": 0,
+      "manifest": {
+        "id": "hastrekha",
+        "name": "Hastrekha",
+        "package": "com.itsash.hastrekha",
+        "tagline": "Offline Vedic palm reading from a photo, in English or Hindi.",
+        "description": "Take a photo of your palm and get a Vedic palm reading in English or Hindi. Hastrekha finds the lines on your phone, lets you check them, then explains the hand type, lines, mounds and signs, life areas, a timeline, your birth star and remedies. Nothing leaves your phone. For reflection and enjoyment, not advice.",
+        "category": "Lifestyle",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://hastrekha.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.6",
+        "notes": "**Full Changelog**: https://github.com/its-ash/hastrekha/compare/v1.0.5...v1.0.6",
+        "publishedAt": "2026-11-26T14:47:36Z",
+        "htmlUrl": "https://github.com/its-ash/hastrekha/releases/tag/v1.0.6",
+        "apkName": "hastrekha.apk",
+        "apkUrl": "https://github.com/its-ash/hastrekha/releases/download/v1.0.6/hastrekha.apk",
+        "apkSize": 63764874,
+        "apkSha256": "56d2d8d6bf8a7615ec7c6adb5d9de0eacacb3b2a35f5ca281100134cecb1c322",
+        "sha256Url": "https://github.com/its-ash/hastrekha/releases/download/v1.0.6/hastrekha.apk.sha256"
+      }
+    },
+    {
+      "repo": "hydra",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/hydra",
+      "stars": 0,
+      "manifest": {
+        "id": "hydra",
+        "name": "Hydra",
+        "package": "com.itsash.hydra",
+        "tagline": "Track your water and get smart reminders. Log a glass from the notification or a widget.",
+        "description": "Hydra tracks how much water you drink and reminds you at the right time. See a progress ring for today, add a glass with one tap, and keep a streak of days you reach your goal. Your goal comes from your body weight, activity and the weather, or you can set it yourself. Reminders arrive between your wake and sleep time, skip you if you just drank, and stop once you reach the goal. Add water straight from the notification or the home-screen widget without opening the app. Review the last 7 or 30 days, in ml or oz. Everything stays on your phone.",
+        "category": "Health & Fitness",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://hydra.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.5",
+        "notes": "**Full Changelog**: https://github.com/its-ash/hydra/compare/v1.0.4...v1.0.5",
+        "publishedAt": "2026-11-26T14:26:29Z",
+        "htmlUrl": "https://github.com/its-ash/hydra/releases/tag/v1.0.5",
+        "apkName": "hydra.apk",
+        "apkUrl": "https://github.com/its-ash/hydra/releases/download/v1.0.5/hydra.apk",
+        "apkSize": 53519213,
+        "apkSha256": "47a03272d4ff97a1173091dc4be89843377236c513aabfa2434f55fdf83d6787",
+        "sha256Url": "https://github.com/its-ash/hydra/releases/download/v1.0.5/hydra.apk.sha256"
+      }
+    },
+    {
+      "repo": "iconx",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/iconx",
+      "stars": 0,
+      "manifest": {
+        "id": "iconx",
+        "name": "iconX",
+        "package": "com.itsash.iconx",
+        "tagline": "A pixel-art icon pack: every app icon redrawn as two-color pixel tiles.",
+        "description": "iconX turns your home screen into pixel art. Every icon is a two-color tile drawn on a 16 by 16 pixel grid. Hundreds of apps are covered, with a focus on India: UPI apps and banks, shopping and food delivery, IRCTC and travel, OTT, news and cricket, government, telecom and learning apps, plus Google and global apps and the built-in apps of Samsung, Xiaomi, Vivo, Oppo, Realme and Motorola phones. Apply it in Nova, Lawnchair, Smart Launcher, Niagara, Action Launcher and other launchers that support icon packs. Apps without an icon get a matching pixel tile behind their normal icon. The app shows which of your apps are covered and lets you send an icon request for the rest. No account, no ads, no tracking.",
+        "category": "Personalization",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://iconx.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.3",
+        "notes": "**Full Changelog**: https://github.com/its-ash/iconx/compare/v1.0.2...v1.0.3",
+        "publishedAt": "2026-11-26T14:49:30Z",
+        "htmlUrl": "https://github.com/its-ash/iconx/releases/tag/v1.0.3",
+        "apkName": "iconx.apk",
+        "apkUrl": "https://github.com/its-ash/iconx/releases/download/v1.0.3/iconx.apk",
+        "apkSize": 52414211,
+        "apkSha256": "7a6466b969b69edbad0348c0501ae1df4c8e77b377c461c42a5654aec51cc92a",
+        "sha256Url": "https://github.com/its-ash/iconx/releases/download/v1.0.3/iconx.apk.sha256"
+      }
+    },
+    {
+      "repo": "kamp",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/kamp",
+      "stars": 0,
+      "manifest": {
+        "id": "kamp",
+        "name": "Kamp",
+        "package": "com.itsash.kamp",
+        "tagline": "Vibration meter and seismograph for washing machines, fans, engines and floors.",
+        "description": "Kamp turns your phone into a vibration meter. Rest it on a washing machine, fan, car engine, floor or bridge and watch a live seismograph of the shaking, with the current, peak and RMS acceleration, the dominant frequency and a simple intensity label from calm to severe. Record a session, save it, open the trace later and share it as CSV. Everything runs on your phone, with no ads and no tracking.",
+        "category": "Tools",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://kamp.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.2",
+        "notes": "**Full Changelog**: https://github.com/its-ash/kamp/compare/v1.0.1...v1.0.2",
+        "publishedAt": "2026-11-26T14:51:01Z",
+        "htmlUrl": "https://github.com/its-ash/kamp/releases/tag/v1.0.2",
+        "apkName": "kamp.apk",
+        "apkUrl": "https://github.com/its-ash/kamp/releases/download/v1.0.2/kamp.apk",
+        "apkSize": 52635749,
+        "apkSha256": "70f7c24a2bef06bc56d3108d38136825a826dbde659ab9f82a7bbf8ef61ac361",
+        "sha256Url": "https://github.com/its-ash/kamp/releases/download/v1.0.2/kamp.apk.sha256"
+      }
+    },
+    {
+      "repo": "klick",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/klick",
+      "stars": 1,
+      "manifest": {
+        "id": "klick",
+        "name": "Klick",
+        "package": "com.itsash.klick",
+        "tagline": "A fully automatic camera that shoots RAW bursts and merges them into one clean photo.",
+        "description": "Klick is a point-and-shoot camera with nothing to set. Press the shutter and it captures a burst of RAW frames, chosen automatically from the scene: a few short frames in daylight, up to twelve in the dark, always exposed to protect highlights and limited by your hand shake. A native Rust engine on your phone aligns the frames, merges them to cut noise, develops the RAW with proper colour, lifts shadows and tames highlights, then denoises, sharpens and saves a JPEG. The reference frame can be kept as a DNG. Everything runs on your phone, with no ads and no tracking.",
+        "category": "Photography",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://klick.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.6",
+        "notes": "**Full Changelog**: https://github.com/its-ash/klick/compare/v1.0.5...v1.0.6",
+        "publishedAt": "2026-12-02T03:13:26Z",
+        "htmlUrl": "https://github.com/its-ash/klick/releases/tag/v1.0.6",
+        "apkName": "klick.apk",
+        "apkUrl": "https://github.com/its-ash/klick/releases/download/v1.0.6/klick.apk",
+        "apkSize": 53908242,
+        "apkSha256": "125f985ae45fe5d08e999c4760be2bf1537f44c51f712829b12faf1d6d9e99df",
+        "sha256Url": "https://github.com/its-ash/klick/releases/download/v1.0.6/klick.apk.sha256"
+      }
+    },
+    {
+      "repo": "kundli",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/kundli",
+      "stars": 0,
+      "manifest": {
+        "id": "kundli",
+        "name": "Kundli",
+        "package": "com.itsash.kundli",
+        "tagline": "Offline Vedic birth chart and Guna Milan marriage matching, North and South Indian styles.",
+        "description": "Kundli draws your Vedic birth chart on your phone with no internet. Save several profiles with name, birth date, time and place (about 340 cities with time zones). See the Lagna, Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn, Rahu and Ketu in a North Indian diamond or South Indian chart, with sign, degree, nakshatra, pada and house for each planet, using the Lahiri ayanamsa. The Moon sign, nakshatra and a full Vimshottari dasha and antardasha timeline are included. Guna Milan scores the Ashtakoota 36 points for two profiles with a breakdown of all eight kootas, and checks Manglik dosha. English with Sanskrit names. Traditional guidance, not certainty.",
+        "category": "Lifestyle",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://kundli.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.2",
+        "notes": "**Full Changelog**: https://github.com/its-ash/kundli/compare/v1.0.1...v1.0.2",
+        "publishedAt": "2026-11-26T14:54:09Z",
+        "htmlUrl": "https://github.com/its-ash/kundli/releases/tag/v1.0.2",
+        "apkName": "kundli.apk",
+        "apkUrl": "https://github.com/its-ash/kundli/releases/download/v1.0.2/kundli.apk",
+        "apkSize": 54243027,
+        "apkSha256": "c8c176351b66a1a6ca9d1c48a5f7ee0cf9bbdf16355f1e3bd3cc750b16d996cd",
+        "sha256Url": "https://github.com/its-ash/kundli/releases/download/v1.0.2/kundli.apk.sha256"
+      }
+    },
+    {
+      "repo": "levelr",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/levelr",
+      "stars": 0,
+      "manifest": {
+        "id": "levelr",
+        "name": "Levelr",
+        "package": "com.itsash.levelr",
+        "tagline": "Bubble level, angle, ruler, sound meter and compass in one app.",
+        "description": "Levelr turns your phone into a measuring toolbox. Check a surface with the bubble level, read an angle with the inclinometer, measure with an on-screen ruler drawn at true scale, estimate loudness with the sound meter, and find your heading with the compass. Everything runs on your phone, with no ads and no tracking.",
+        "category": "Tools",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://levelr.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.5",
+        "notes": "**Full Changelog**: https://github.com/its-ash/levelr/compare/v1.0.4...v1.0.5",
+        "publishedAt": "2026-11-26T14:55:23Z",
+        "htmlUrl": "https://github.com/its-ash/levelr/releases/tag/v1.0.5",
+        "apkName": "levelr.apk",
+        "apkUrl": "https://github.com/its-ash/levelr/releases/download/v1.0.5/levelr.apk",
+        "apkSize": 50400589,
+        "apkSha256": "b0aeaae461eb5775bb9888a98f7849ebbda369e8621457dcbed3a42a694ed544",
+        "sha256Url": "https://github.com/its-ash/levelr/releases/download/v1.0.5/levelr.apk.sha256"
+      }
+    },
+    {
+      "repo": "linkdrop",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/linkdrop",
+      "stars": 0,
+      "manifest": {
+        "id": "linkdrop",
+        "name": "LinkDrop",
+        "package": "com.itsash.linkdrop",
+        "tagline": "Share any link. Download any video or file fast.",
+        "description": "A multi-platform, multi-threaded download manager for Android. Share or paste a link from YouTube, Instagram, Facebook, TikTok, X, Reddit, Pinterest, Vimeo, Threads, Dailymotion, HLS streams, or any website with video or direct files. Pick video quality (up to 4K with lossless audio merging) or audio-only, pause and resume across up to 16 parallel connections, and access saved files directly in Downloads and Gallery. No account, no cloud.",
+        "category": "Tools",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://linkdrop.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.8",
+        "notes": "**Full Changelog**: https://github.com/its-ash/linkdrop/compare/v1.0.7...v1.0.8",
+        "publishedAt": "2026-12-12T11:04:20Z",
+        "htmlUrl": "https://github.com/its-ash/linkdrop/releases/tag/v1.0.8",
+        "apkName": "linkdrop.apk",
+        "apkUrl": "https://github.com/its-ash/linkdrop/releases/download/v1.0.8/linkdrop.apk",
+        "apkSize": 59293727,
+        "apkSha256": "b1fa1afdbd37f46bad8593db634a1e30a4c9dca0102b47700548c16f67c97597",
+        "sha256Url": "https://github.com/its-ash/linkdrop/releases/download/v1.0.8/linkdrop.apk.sha256"
+      }
+    },
+    {
+      "repo": "metal",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/metal",
+      "stars": 0,
+      "manifest": {
+        "id": "metal",
+        "name": "Metal",
+        "package": "com.itsash.metal",
+        "tagline": "Metal detector for studs, nails, pipes and rebar, using your phone's magnetometer.",
+        "description": "Metal turns your phone into a metal detector. Zero it away from metal, then sweep slowly: a live meter, graph, rising tone and vibration show where iron and steel are hiding, such as studs, nails, pipes, rebar and lost tools. It finds iron, steel, nickel and magnets, not aluminium, copper, gold or silver. Everything runs on your phone, with no ads and no tracking.",
+        "category": "Tools",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://metal.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.3",
+        "notes": "**Full Changelog**: https://github.com/its-ash/metal/compare/v1.0.2...v1.0.3",
+        "publishedAt": "2026-11-26T14:58:47Z",
+        "htmlUrl": "https://github.com/its-ash/metal/releases/tag/v1.0.3",
+        "apkName": "metal.apk",
+        "apkUrl": "https://github.com/its-ash/metal/releases/download/v1.0.3/metal.apk",
+        "apkSize": 48804417,
+        "apkSha256": "96616a67f3fc3dca803135ca2218e5d89026d10257fb4a538d0aba71c0cf3171",
+        "sha256Url": "https://github.com/its-ash/metal/releases/download/v1.0.3/metal.apk.sha256"
+      }
+    },
+    {
+      "repo": "moon-locator",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/moon-locator",
+      "stars": 0,
+      "manifest": {
+        "id": "moon-locator",
+        "name": "Moon Locator",
+        "package": "com.itsash.moon_locator",
+        "tagline": "Point your phone at the sky and find the moon. Slide through time to see when you can see it.",
+        "description": "Moon Locator shows where the moon is on your live camera view, from your GPS position and the time. When the moon is off screen, an arrow and a compass strip tell you which way to turn. Move the time slider from 12 hours back to 48 hours ahead, or pick any date, to see the moon's height over the day and night, moonrise, moonset and the best time to look. A realistic moon image shows the phase, percent lit and distance. All calculations run on the phone.",
+        "category": "Tools",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://moon-locator.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.4",
+        "notes": "**Full Changelog**: https://github.com/its-ash/moon-locator/compare/v1.0.3...v1.0.4",
+        "publishedAt": "2026-11-26T15:00:52Z",
+        "htmlUrl": "https://github.com/its-ash/moon-locator/releases/tag/v1.0.4",
+        "apkName": "moon-locator.apk",
+        "apkUrl": "https://github.com/its-ash/moon-locator/releases/download/v1.0.4/moon-locator.apk",
+        "apkSize": 54852155,
+        "apkSha256": "342222c079bd7eeaad3c61e0bbda2f44b744f0140c5be14e2c2d94a9f56345d5",
+        "sha256Url": "https://github.com/its-ash/moon-locator/releases/download/v1.0.4/moon-locator.apk.sha256"
+      }
+    },
+    {
+      "repo": "netlook",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/netlook",
+      "stars": 0,
+      "manifest": {
+        "id": "netlook",
+        "name": "Netlook",
+        "package": "com.itsash.netlook",
+        "tagline": "See who is on your Wi-Fi.",
+        "description": "Netlook scans your Wi-Fi and lists every device that answers, with names from reverse DNS, NetBIOS, mDNS and UPnP, open ports and a guessed type such as printer, TV or camera. Name your devices, mark the ones you know, test their latency, and get an alert when a new one joins. Everything runs on your phone, with no account and no tracking.",
+        "category": "Tools",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://netlook.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.4",
+        "notes": "**Full Changelog**: https://github.com/its-ash/netlook/compare/v1.0.3...v1.0.4",
+        "publishedAt": "2026-11-26T15:02:13Z",
+        "htmlUrl": "https://github.com/its-ash/netlook/releases/tag/v1.0.4",
+        "apkName": "netlook.apk",
+        "apkUrl": "https://github.com/its-ash/netlook/releases/download/v1.0.4/netlook.apk",
+        "apkSize": 53151819,
+        "apkSha256": "bd9cce4a4da2f9249ea512716fbd3bce819f684ad796e1a098aa70333e00db5c",
+        "sha256Url": "https://github.com/its-ash/netlook/releases/download/v1.0.4/netlook.apk.sha256"
+      }
+    },
+    {
+      "repo": "netshield",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/netshield",
+      "stars": 1,
+      "manifest": {
+        "id": "netshield",
+        "name": "NetShield",
+        "package": "com.itsash.netshield",
+        "tagline": "Block ads, trackers and malware in every app with a private on-phone DNS filter.",
+        "description": "NetShield blocks ads, trackers and malware for the whole phone. It runs a local DNS-only VPN: only DNS requests pass through it, so your speed and battery are not affected and your traffic never leaves for a VPN server. Requests are checked against strong blocklists (HaGeZi Pro++, OISD Big, AdGuard DNS) and your own rules, hidden CNAME trackers are caught, and apps that try to skip it with their own DNS are stopped. See every request with the app that made it, block or allow a domain everywhere or just for one app, and let apps that break skip NetShield. Allowed requests go out encrypted over DNS-over-HTTPS.",
+        "category": "Privacy",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://netshield.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.4",
+        "notes": "**Full Changelog**: https://github.com/its-ash/netshield/compare/v1.0.3...v1.0.4",
+        "publishedAt": "2026-11-26T15:03:31Z",
+        "htmlUrl": "https://github.com/its-ash/netshield/releases/tag/v1.0.4",
+        "apkName": "netshield.apk",
+        "apkUrl": "https://github.com/its-ash/netshield/releases/download/v1.0.4/netshield.apk",
+        "apkSize": 52646349,
+        "apkSha256": "10c8e60d85aed61b9f5f383f9393b0bf1e39ca3e8d1e7e4e71a0c49d4c3c3be2",
+        "sha256Url": "https://github.com/its-ash/netshield/releases/download/v1.0.4/netshield.apk.sha256"
+      }
+    },
+    {
+      "repo": "panchang",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/panchang",
+      "stars": 0,
+      "manifest": {
+        "id": "panchang",
+        "name": "Panchang",
+        "package": "com.itsash.panchang",
+        "tagline": "Daily Hindu panchang for your city: tithi, nakshatra, muhurat and a monthly calendar, offline.",
+        "description": "Panchang shows the Hindu almanac for any date and city: vaar, tithi with its end time, nakshatra, yoga, karana, sunrise, sunset, moonrise, moonset, moon sign, Hindu month (amanta or purnimanta), Vikram and Shaka samvat, ritu and ayana. It lists Rahu Kaal, Yamaganda, Gulika Kaal, Abhijit, Brahma Muhurat, Dur Muhurat and the day and night choghadiya, with the current one highlighted, and a month calendar that marks Purnima, Amavasya and Ekadashi. Everything is calculated on your phone with no internet. Choose a city from the built-in list or let GPS pick the nearest one. English and Hindi.",
+        "category": "Lifestyle",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://panchang.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.6",
+        "notes": "**Full Changelog**: https://github.com/its-ash/panchang/compare/v1.0.5...v1.0.6",
+        "publishedAt": "2026-11-26T15:04:50Z",
+        "htmlUrl": "https://github.com/its-ash/panchang/releases/tag/v1.0.6",
+        "apkName": "panchang.apk",
+        "apkUrl": "https://github.com/its-ash/panchang/releases/download/v1.0.6/panchang.apk",
+        "apkSize": 53650872,
+        "apkSha256": "a98d18e54bc3ad3372167b9f862b3a7c8043d8c7af0396a1dadfa8510caf2b28",
+        "sha256Url": "https://github.com/its-ash/panchang/releases/download/v1.0.6/panchang.apk.sha256"
+      }
+    },
+    {
+      "repo": "path",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/path",
+      "stars": 0,
+      "manifest": {
+        "id": "path",
+        "name": "Path",
+        "package": "com.itsash.path",
+        "tagline": "Chalisa, Aarti and mantras offline, with a japa counter and a daily reminder.",
+        "description": "Path keeps the traditional prayers on your phone, fully offline. Read the Hanuman Chalisa, Shiv Chalisa, Durga Chalisa, aartis, mantras and stutis in Devanagari, with a readable transliteration and a short meaning in English or Hindi. Adjust the font size, keep the screen on, auto-scroll at your own speed, and count how many times you have completed each text. The japa counter turns the whole screen and the volume keys into a mala: a short vibration for every bead, a long one at every mala of 27, 54, 108 or your own number, with daily goal, streak and history. Path suggests today's text by the weekday deity and can remind you every day at a time you choose. No account, no ads, no internet needed.",
+        "category": "Lifestyle",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://path.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": null
+    },
+    {
+      "repo": "pocketlock",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/pocketlock",
+      "stars": 0,
+      "manifest": {
+        "id": "pocketlock",
+        "name": "Pocketlock",
+        "package": "com.itsash.pocketlock",
+        "tagline": "A private, encrypted vault for your photos, videos and files.",
+        "description": "Pocketlock hides photos, videos and files behind a PIN or your fingerprint. Everything is encrypted with AES-256 on your phone and never leaves it: no account, no cloud, no tracking. Import from your gallery, keep your files in albums, view and play them inside the app, and export or share them when you choose. The vault is hidden from recents and screenshots, and locks itself when you leave. There is no reset: if you forget your PIN and lose your fingerprint, your files cannot be recovered.",
+        "category": "Tools",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://pocketlock.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.5",
+        "notes": "**Full Changelog**: https://github.com/its-ash/pocketlock/compare/v1.0.4...v1.0.5",
+        "publishedAt": "2026-11-26T15:06:47Z",
+        "htmlUrl": "https://github.com/its-ash/pocketlock/releases/tag/v1.0.5",
+        "apkName": "pocketlock.apk",
+        "apkUrl": "https://github.com/its-ash/pocketlock/releases/download/v1.0.5/pocketlock.apk",
+        "apkSize": 55205675,
+        "apkSha256": "e1f4908ba16c6fd2fbbe9f83c863922af10b4fbba6708a4a99ec43043c6f08b4",
+        "sha256Url": "https://github.com/its-ash/pocketlock/releases/download/v1.0.5/pocketlock.apk.sha256"
+      }
+    },
+    {
+      "repo": "quietly",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/quietly",
+      "stars": 0,
+      "manifest": {
+        "id": "quietly",
+        "name": "Quietly",
+        "package": "com.itsash.quietly",
+        "tagline": "Automatic phone profiles: when you reach the office, go silent. At night, Do Not Disturb.",
+        "description": "Quietly changes your phone's settings for you. Make rules like \"when I'm on the office Wi-Fi, set the ringer to vibrate\", \"from 23:00 to 07:00, turn on Do Not Disturb\" or \"when my car's Bluetooth connects, set media volume to 70%\". Conditions: Wi-Fi network, time and weekdays, headphones, a Bluetooth device, charging and low battery. Actions: ringer mode, Do Not Disturb, media and ring volume, screen brightness, open an app, or show a notification. When two rules clash, the one higher in your list wins, and Quietly puts your old settings back when a rule stops. It runs in the background, starts after a reboot, and has a Quick Settings tile to pause everything. Everything stays on your phone.",
+        "category": "Utilities",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://quietly.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.5",
+        "notes": "**Full Changelog**: https://github.com/its-ash/quietly/compare/v1.0.4...v1.0.5",
+        "publishedAt": "2026-11-26T15:08:35Z",
+        "htmlUrl": "https://github.com/its-ash/quietly/releases/tag/v1.0.5",
+        "apkName": "quietly.apk",
+        "apkUrl": "https://github.com/its-ash/quietly/releases/download/v1.0.5/quietly.apk",
+        "apkSize": 53982393,
+        "apkSha256": "3626e0830a2301060e6d5f162baa2005849888fa23cfd7995be3c91b38492774",
+        "sha256Url": "https://github.com/its-ash/quietly/releases/download/v1.0.5/quietly.apk.sha256"
+      }
+    },
+    {
+      "repo": "recoverx",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/recoverx",
+      "stars": 0,
+      "manifest": {
+        "id": "recoverx",
+        "name": "RecoverX",
+        "package": "com.ashvinijangid.recoverx",
+        "tagline": "Find hidden, renamed and orphaned files by their signature.",
+        "description": "RecoverX scans your storage and identifies files by their binary signature (magic numbers), so it finds hidden files, files with wrong or missing extensions, and orphaned files still on disk. Preview, then export with hash-verified reports. It cannot bring back files the system has already erased.",
+        "category": "Tools",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://recoverx.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.8",
+        "notes": "**Full Changelog**: https://github.com/its-ash/recoverx/compare/v1.0.7...v1.0.8",
+        "publishedAt": "2026-11-26T15:11:35Z",
+        "htmlUrl": "https://github.com/its-ash/recoverx/releases/tag/v1.0.8",
+        "apkName": "recoverx.apk",
+        "apkUrl": "https://github.com/its-ash/recoverx/releases/download/v1.0.8/recoverx.apk",
+        "apkSize": 63333552,
+        "apkSha256": "f3d3d2bc3fb1f509e820a40543dac9266c4b44b2214fd13c8b84bf29c2eb7b42",
+        "sha256Url": "https://github.com/its-ash/recoverx/releases/download/v1.0.8/recoverx.apk.sha256"
+      }
+    },
+    {
+      "repo": "scanbox",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/scanbox",
+      "stars": 0,
+      "manifest": {
+        "id": "scanbox",
+        "name": "Scanbox",
+        "package": "com.ashvini.snappdf",
+        "tagline": "Turn your camera into an offline document scanner.",
+        "description": "Point, capture, done. Scanbox finds the page edges, cleans up the shot and builds a multi-page PDF. Filters, on-device OCR, A4/Letter/Legal export, password-protected PDFs, share and print. Fully offline, no account.",
+        "category": "Productivity",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://scanbox.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.10",
+        "notes": "**Full Changelog**: https://github.com/its-ash/scanbox/compare/v1.0.9...v1.0.10",
+        "publishedAt": "2026-11-26T15:13:49Z",
+        "htmlUrl": "https://github.com/its-ash/scanbox/releases/tag/v1.0.10",
+        "apkName": "scanbox.apk",
+        "apkUrl": "https://github.com/its-ash/scanbox/releases/download/v1.0.10/scanbox.apk",
+        "apkSize": 93668874,
+        "apkSha256": "f802c39152b8702c40c160e73c4e06713a6eeb4326ffe7229dbe6928dab0bc79",
+        "sha256Url": "https://github.com/its-ash/scanbox/releases/download/v1.0.10/scanbox.apk.sha256"
+      }
+    },
+    {
+      "repo": "seek",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/seek",
+      "stars": 0,
+      "manifest": {
+        "id": "seek",
+        "name": "Seek",
+        "package": "com.itsash.seek",
+        "tagline": "Find lost earbuds, watches and Bluetooth tags with a hot and cold meter.",
+        "description": "Seek finds the Bluetooth things you lost. Pick your earbuds, watch, fitness band, speaker or BLE tag from the list of paired and nearby devices, then walk around: a big hot and cold meter, a rough distance, a closer or farther arrow, and a beep or vibration that speeds up as you get near guide you to it. For connected earbuds, a Play sound button plays a loud tone through them. No account, no location tracking. The only network use is the update check in Settings.",
+        "category": "Utilities",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://seek.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.3",
+        "notes": "**Full Changelog**: https://github.com/its-ash/seek/compare/v1.0.2...v1.0.3",
+        "publishedAt": "2026-11-26T15:14:51Z",
+        "htmlUrl": "https://github.com/its-ash/seek/releases/tag/v1.0.3",
+        "apkName": "seek.apk",
+        "apkUrl": "https://github.com/its-ash/seek/releases/download/v1.0.3/seek.apk",
+        "apkSize": 48631749,
+        "apkSha256": "0f0e0f447855566d23e5f2a38b5e97977b167e64d69723aac725f976e31388ca",
+        "sha256Url": "https://github.com/its-ash/seek/releases/download/v1.0.3/seek.apk.sha256"
+      }
+    },
+    {
+      "repo": "shadow",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/shadow",
+      "stars": 0,
+      "manifest": {
+        "id": "shadow",
+        "name": "Shadow",
+        "package": "com.itsash.shadow",
+        "tagline": "Warns when an unknown Bluetooth tracker, such as an AirTag, seems to travel with you.",
+        "description": "Shadow is an anti-stalking helper. It listens for Bluetooth item trackers (Apple AirTag and Find My accessories, Samsung SmartTag, Tile, Chipolo and Google Find My Device trackers) and warns you when the same one keeps showing up near you across time and places. Scan now lists the trackers around you and a hot/cold finder helps you locate one. Optional background protection scans quietly every few minutes and sends an alert when a tracker has been with you for about half an hour and at least two places. You can ignore your own trackers. Everything stays on your phone; no account, no analytics.",
+        "category": "Safety",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://shadow.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.3",
+        "notes": "**Full Changelog**: https://github.com/its-ash/shadow/compare/v1.0.2...v1.0.3",
+        "publishedAt": "2026-11-26T15:15:57Z",
+        "htmlUrl": "https://github.com/its-ash/shadow/releases/tag/v1.0.3",
+        "apkName": "shadow.apk",
+        "apkUrl": "https://github.com/its-ash/shadow/releases/download/v1.0.3/shadow.apk",
+        "apkSize": 49277117,
+        "apkSha256": "0f720f30c654c479f904082fcfb21ef5d03f31fbe67cc9a8ab162ae56bdbbd41",
+        "sha256Url": "https://github.com/its-ash/shadow/releases/download/v1.0.3/shadow.apk.sha256"
+      }
+    },
+    {
+      "repo": "sift",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/sift",
+      "stars": 0,
+      "manifest": {
+        "id": "sift",
+        "name": "Sift",
+        "package": "com.itsash.sift",
+        "tagline": "Sort your SMS inbox into categories and delete them in bulk.",
+        "description": "Sift sorts your SMS inbox into OTPs, bank and payments, orders and deliveries, promotions, alerts and personal messages. Delete a whole category, pick single messages, or select everything and clear it in one go. Sorting happens on your phone and your messages never leave it.",
+        "category": "Utilities",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://sift.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.6",
+        "notes": "**Full Changelog**: https://github.com/its-ash/sift/compare/v1.0.5...v1.0.6",
+        "publishedAt": "2026-11-26T15:17:05Z",
+        "htmlUrl": "https://github.com/its-ash/sift/releases/tag/v1.0.6",
+        "apkName": "sift.apk",
+        "apkUrl": "https://github.com/its-ash/sift/releases/download/v1.0.6/sift.apk",
+        "apkSize": 49535309,
+        "apkSha256": "28081999c6a6a70c312187afcf55a0a39a3805e6980e54680b0f06055c4d5932",
+        "sha256Url": "https://github.com/its-ash/sift/releases/download/v1.0.6/sift.apk.sha256"
+      }
+    },
+    {
+      "repo": "snoop",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/snoop",
+      "stars": 0,
+      "manifest": {
+        "id": "snoop",
+        "name": "Snoop",
+        "package": "com.itsash.snoop",
+        "tagline": "Hidden camera detector: a guided check of hotel rooms, rentals and changing rooms.",
+        "description": "Snoop walks you through five quick checks for hidden cameras: a Wi-Fi network scan for IP cameras (open video ports, ONVIF, camera makers), an infrared LED finder, a lens glint finder with the torch, a magnet sweep for hidden electronics, and a Bluetooth scan. A where-to-look guide covers smoke detectors, chargers, clocks and mirrors. Snoop helps you look but cannot guarantee a room is clear. Everything runs on your phone, with no ads and no tracking.",
+        "category": "Tools",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://snoop.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.3",
+        "notes": "**Full Changelog**: https://github.com/its-ash/snoop/compare/v1.0.2...v1.0.3",
+        "publishedAt": "2026-11-26T15:18:24Z",
+        "htmlUrl": "https://github.com/its-ash/snoop/releases/tag/v1.0.3",
+        "apkName": "snoop.apk",
+        "apkUrl": "https://github.com/its-ash/snoop/releases/download/v1.0.3/snoop.apk",
+        "apkSize": 50875812,
+        "apkSha256": "ef08e6a7ef6047cdff66b05fc66cfdf168f3f27dee49b4cce967ec712a639448",
+        "sha256Url": "https://github.com/its-ash/snoop/releases/download/v1.0.3/snoop.apk.sha256"
+      }
+    },
+    {
+      "repo": "sruti",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/sruti",
+      "stars": 0,
+      "manifest": {
+        "id": "sruti",
+        "name": "Sruti",
+        "package": "com.itsash.sruti",
+        "tagline": "Guitar and Indian classical tuner with a tanpura drone. Works offline.",
+        "description": "Sruti is an instrument tuner and sruti box. Tune a guitar, bass or ukulele in many tunings, read any note in chromatic mode, or sing and play against your own Sa and see the swara (Sa Re Ga Ma Pa Dha Ni, komal and tivra, mandra and taar) with the deviation in cents. A synthesized tanpura drone plays Pa, Ma or Ni with Sa, or a steady sruti, tuned to your Sa. Everything runs on your phone, with no ads and no tracking.",
+        "category": "Tools",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://sruti.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.3",
+        "notes": "**Full Changelog**: https://github.com/its-ash/sruti/compare/v1.0.2...v1.0.3",
+        "publishedAt": "2026-11-26T15:19:33Z",
+        "htmlUrl": "https://github.com/its-ash/sruti/releases/tag/v1.0.3",
+        "apkName": "sruti.apk",
+        "apkUrl": "https://github.com/its-ash/sruti/releases/download/v1.0.3/sruti.apk",
+        "apkSize": 50404197,
+        "apkSha256": "a4d1e4fac0a93e59e1169e0e945a4bfa36662b8dcf2f3ab25d36bf9c04f0fcbe",
+        "sha256Url": "https://github.com/its-ash/sruti/releases/download/v1.0.3/sruti.apk.sha256"
+      }
+    },
+    {
+      "repo": "talkie",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/talkie",
+      "stars": 0,
+      "manifest": {
+        "id": "talkie",
+        "name": "Talkie",
+        "package": "com.itsash.talkie",
+        "tagline": "Push-to-talk walkie-talkie between phones on the same Wi-Fi. No internet, no account.",
+        "description": "Talkie turns phones on the same Wi-Fi, or on one phone's hotspot, into walkie-talkies. Pick a channel from 1 to 16, add an optional private code, then hold the big button (or press volume-down) to talk. Everyone on the channel hears you, you see who is online and who is talking, and only one person talks at a time. Talkie keeps listening in the background with a notification. Voice stays on your local network: no internet, no account, no server.",
+        "category": "Communication",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://talkie.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.3",
+        "notes": "**Full Changelog**: https://github.com/its-ash/talkie/compare/v1.0.2...v1.0.3",
+        "publishedAt": "2026-11-26T15:20:42Z",
+        "htmlUrl": "https://github.com/its-ash/talkie/releases/tag/v1.0.3",
+        "apkName": "talkie.apk",
+        "apkUrl": "https://github.com/its-ash/talkie/releases/download/v1.0.3/talkie.apk",
+        "apkSize": 51451885,
+        "apkSha256": "4314f180ba26be6fde4e5adaa813059f9881854dc8162f4b6395a8f144e3303a",
+        "sha256Url": "https://github.com/its-ash/talkie/releases/download/v1.0.3/talkie.apk.sha256"
+      }
+    },
+    {
+      "repo": "tidy",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/tidy",
+      "stars": 0,
+      "manifest": {
+        "id": "tidy",
+        "name": "Tidy",
+        "package": "com.itsash.tidy",
+        "tagline": "Clean your gallery: duplicates, similar shots, blurry photos, screenshots and big videos.",
+        "description": "Tidy scans your photos and videos on the phone and groups the clutter: exact duplicates, similar burst shots (it keeps the best one), blurry photos, screenshots, WhatsApp and Telegram media, large videos and old downloads. Review each group, pick what to remove and delete it in one step, or move it to the trash. Everything is analysed on your phone and nothing is uploaded.",
+        "category": "Tools",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://tidy.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.5",
+        "notes": "**Full Changelog**: https://github.com/its-ash/tidy/compare/v1.0.4...v1.0.5",
+        "publishedAt": "2026-11-26T15:21:58Z",
+        "htmlUrl": "https://github.com/its-ash/tidy/releases/tag/v1.0.5",
+        "apkName": "tidy.apk",
+        "apkUrl": "https://github.com/its-ash/tidy/releases/download/v1.0.5/tidy.apk",
+        "apkSize": 50540145,
+        "apkSha256": "248874726e715cde9e5423501e41a0dce60902b327a39f91f6893f5dd65a2521",
+        "sha256Url": "https://github.com/its-ash/tidy/releases/download/v1.0.5/tidy.apk.sha256"
+      }
+    },
+    {
+      "repo": "udhaar",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/udhaar",
+      "stars": 0,
+      "manifest": {
+        "id": "udhaar",
+        "name": "Udhaar",
+        "package": "com.itsash.udhaar",
+        "tagline": "Keep track of who owes you and whom you owe. Send a polite UPI reminder in one tap.",
+        "description": "Udhaar is a simple lending ledger for money you give to or get from friends, family and colleagues. Add people, note what you gave or got with an amount, a note and a date, and see each person's balance and your totals at a glance. Set a due date to get a notification on the day. Send a polite reminder through WhatsApp or any app, with a UPI payment link that has your own UPI ID and the amount. When you owe someone whose UPI ID you saved, pay them with one tap. Settle up clears a balance, and you can export everything as a CSV file. It works fully offline and everything stays on your phone.",
+        "category": "Finance",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://udhaar.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.2",
+        "notes": "**Full Changelog**: https://github.com/its-ash/udhaar/compare/v1.0.1...v1.0.2",
+        "publishedAt": "2026-11-26T15:23:36Z",
+        "htmlUrl": "https://github.com/its-ash/udhaar/releases/tag/v1.0.2",
+        "apkName": "udhaar.apk",
+        "apkUrl": "https://github.com/its-ash/udhaar/releases/download/v1.0.2/udhaar.apk",
+        "apkSize": 54732092,
+        "apkSha256": "13d5a49b0d96eda4d0c8b9f9c160d38263bacf8506d54a3150ccf563713ea2e1",
+        "sha256Url": "https://github.com/its-ash/udhaar/releases/download/v1.0.2/udhaar.apk.sha256"
+      }
+    },
+    {
+      "repo": "uth",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/uth",
+      "stars": 0,
+      "manifest": {
+        "id": "uth",
+        "name": "Uth",
+        "package": "com.itsash.uth",
+        "tagline": "An alarm clock you cannot switch off half asleep. Solve math, shake, scan a code or retype a sentence.",
+        "description": "Uth is an alarm clock that makes you wake up. Set alarms with repeat days, a label, any alarm sound, vibration and a volume that rises slowly. To switch an alarm off you must finish a challenge: solve math problems (easy, medium or hard), shake the phone, scan a QR code or barcode you stuck somewhere you have to walk to, like the bathroom, or retype a sentence. Snoozes are limited per alarm. Alarms ring on time even when the phone is locked or restarted, and the ring screen opens over the lock screen. Test any alarm with one tap, and see how long until the next one on the home screen. Works fully offline, no account.",
+        "category": "Tools",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://uth.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.2",
+        "notes": "**Full Changelog**: https://github.com/its-ash/uth/compare/v1.0.1...v1.0.2",
+        "publishedAt": "2026-11-26T15:25:04Z",
+        "htmlUrl": "https://github.com/its-ash/uth/releases/tag/v1.0.2",
+        "apkName": "uth.apk",
+        "apkUrl": "https://github.com/its-ash/uth/releases/download/v1.0.2/uth.apk",
+        "apkSize": 68900527,
+        "apkSha256": "ae6b075ef3ea87ef89706679611c96a3312cadab2242616f356151c5b4527558",
+        "sha256Url": "https://github.com/its-ash/uth/releases/download/v1.0.2/uth.apk.sha256"
+      }
+    },
+    {
+      "repo": "vrat",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/vrat",
+      "stars": 0,
+      "manifest": {
+        "id": "vrat",
+        "name": "Vrat",
+        "package": "com.itsash.vrat",
+        "tagline": "Ekadashi, Pradosh, Sankashti and festival dates for your city, with reminders, offline.",
+        "description": "Vrat is a fasting and festival calendar for the current and next year. It lists Ekadashi (with its name and parana time), Pradosh, Purnima, Amavasya, Sankashti Chaturthi with moonrise, Vinayaka Chaturthi, Masik Shivratri and Durgashtami, and the major festivals from Makar Sankranti to Chhath. Every date is worked out on your phone for your city from the tithi, with short notes on the meaning, how it is observed and where traditions differ. Choose what to follow and get a reminder the evening before and on the morning. English and Hindi.",
+        "category": "Lifestyle",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://vrat.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.6",
+        "notes": "**Full Changelog**: https://github.com/its-ash/vrat/compare/v1.0.5...v1.0.6",
+        "publishedAt": "2026-11-26T15:26:20Z",
+        "htmlUrl": "https://github.com/its-ash/vrat/releases/tag/v1.0.6",
+        "apkName": "vrat.apk",
+        "apkUrl": "https://github.com/its-ash/vrat/releases/download/v1.0.6/vrat.apk",
+        "apkSize": 54465587,
+        "apkSha256": "2020fc1f9f315b42792e5643f51c36ca5d1f0056eb3309bc9612f91e4a17a70f",
+        "sha256Url": "https://github.com/its-ash/vrat/releases/download/v1.0.6/vrat.apk.sha256"
+      }
+    },
+    {
+      "repo": "watchman",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/watchman",
+      "stars": 0,
+      "manifest": {
+        "id": "watchman",
+        "name": "Watchman",
+        "package": "com.itsash.watchman",
+        "tagline": "Turn an old phone into a home security camera on your Wi-Fi. No cloud, no account.",
+        "description": "Watchman turns a spare phone into a security camera. Put the old phone in Camera mode and it watches the room, detects motion and records short clips. Open Watchman on your own phone in Viewer mode to see the live picture, the motion events and the recorded clips over your home Wi-Fi. Everything stays on your local network, protected by a PIN shown on the camera phone. No cloud, no account, no subscription.",
+        "category": "Security",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://watchman.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.4",
+        "notes": "**Full Changelog**: https://github.com/its-ash/watchman/compare/v1.0.3...v1.0.4",
+        "publishedAt": "2026-11-26T15:28:04Z",
+        "htmlUrl": "https://github.com/its-ash/watchman/releases/tag/v1.0.4",
+        "apkName": "watchman.apk",
+        "apkUrl": "https://github.com/its-ash/watchman/releases/download/v1.0.4/watchman.apk",
+        "apkSize": 53577156,
+        "apkSha256": "9735caf2313388aaf856aa3e47c91bfd44d5e08c713eaff2e68ac4b7254c3e5a",
+        "sha256Url": "https://github.com/its-ash/watchman/releases/download/v1.0.4/watchman.apk.sha256"
+      }
+    },
+    {
+      "repo": "workout.itsash.in",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/workout.itsash.in",
+      "stars": 0,
+      "manifest": {
+        "id": "workout",
+        "name": "Workout",
+        "package": "com.itsash.workout",
+        "tagline": "Evidence-based 4-week progressive gym planner with demos, rest timer, and auto cardio finishers. Offline.",
+        "description": "Workout is an offline evidence-based body recomposition planner in an Obsidian Dark and Electric Volt UI. Defaults to a 4-Day Upper/Lower split with a 4-week progressive rotation (Controlled Full-ROM Foundation, Heavy Tension, Antagonist Supersets, Peak Intensification) plus Week 5 Recovery Deload, alongside 3-Day Full-Body, 5-Day Hybrid ULPPL, and 6-Day PPL splits. Every session automatically ends with a matched cardio finisher (12-3-30 Incline Walk, Zone 2 Walk, Low-Impact HIIT, or Interval Walking). Includes 99 bundled animated exercise and stretch demos with EN/HI instructions, interactive set logging with auto-starting rest countdowns, exit confirmation, and Calendar/PNG summary export. No account, ads, or tracking.",
+        "category": "Health & Fitness",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://workout.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.4",
+        "notes": "**Full Changelog**: https://github.com/its-ash/workout.itsash.in/compare/v1.0.3...v1.0.4",
+        "publishedAt": "2026-12-02T07:13:02Z",
+        "htmlUrl": "https://github.com/its-ash/workout.itsash.in/releases/tag/v1.0.4",
+        "apkName": "workout.apk",
+        "apkUrl": "https://github.com/its-ash/workout.itsash.in/releases/download/v1.0.4/workout.apk",
+        "apkSize": 60193271,
+        "apkSha256": "10bd8ee98f07c688247aee2934613663e9dc764ede57ddb6773ec78180be419e",
+        "sha256Url": "https://github.com/its-ash/workout.itsash.in/releases/download/v1.0.4/workout.apk.sha256"
+      }
+    }
+  ]
+}

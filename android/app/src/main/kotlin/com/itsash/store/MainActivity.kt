@@ -1,13 +1,12 @@
 package com.itsash.store
 
-import android.app.PendingIntent
 import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageInstaller
-import android.content.pm.PackageManager
 import android.net.Uri
 import android.os.Build
+import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
 import android.provider.Settings
@@ -19,8 +18,9 @@ import java.util.concurrent.Executors
 
 /**
  * Bridge for the parts of a store that need the Android package manager:
- * installed versions, the "install unknown apps" permission, PackageInstaller
- * installs, launching and uninstalling apps.
+ * installed versions, the "install unknown apps" permission, verified
+ * PackageInstaller installs, launching/uninstalling apps, and periodic
+ * background auto-update scheduling.
  */
 class MainActivity : FlutterActivity() {
     private val io = Executors.newSingleThreadExecutor()
@@ -29,10 +29,17 @@ class MainActivity : FlutterActivity() {
     companion object {
         const val ACTION_INSTALL_RESULT = "com.itsash.store.INSTALL_RESULT"
         const val EXTRA_PACKAGE = "com.itsash.store.PACKAGE"
+        const val EXTRA_APP_NAME = "com.itsash.store.APP_NAME"
+        const val EXTRA_BACKGROUND = "com.itsash.store.BACKGROUND"
 
         /** Set while the Flutter engine is alive; install results are forwarded to Dart. */
         @Volatile
         var channel: MethodChannel? = null
+    }
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        AutoUpdateScheduler.sync(applicationContext, replace = false)
     }
 
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
@@ -42,8 +49,12 @@ class MainActivity : FlutterActivity() {
         ch.setMethodCallHandler { call, result ->
             try {
                 when (call.method) {
-                    "installedVersion" -> result.success(installedVersion(call.argument<String>("package")!!))
-                    "canInstall" -> result.success(canInstall())
+                    "installedVersion" -> {
+                        val pkg = call.argument<String>("package")!!
+                        val info = ApkInstaller.installedVersion(this, pkg)
+                        result.success(info?.let { mapOf("versionName" to it.versionName, "versionCode" to it.versionCode) })
+                    }
+                    "canInstall" -> result.success(ApkInstaller.canInstall(this))
                     "openInstallSettings" -> {
                         openInstallSettings()
                         result.success(null)
@@ -51,10 +62,14 @@ class MainActivity : FlutterActivity() {
                     "install" -> {
                         val path = call.argument<String>("path")!!
                         val pkg = call.argument<String>("package")!!
+                        val sha256 = call.argument<String>("sha256")
+                        val appName = call.argument<String>("appName")
                         io.execute {
                             try {
-                                val ok = install(path, pkg)
-                                ui.post { result.success(ok) }
+                                when (val res = ApkInstaller.verifyAndInstall(this, File(path), pkg, sha256, appName, background = false)) {
+                                    InstallStartResult.Started -> ui.post { result.success(true) }
+                                    is InstallStartResult.Failed -> ui.post { result.error("verify_failed", res.reason, null) }
+                                }
                             } catch (e: Exception) {
                                 ui.post { result.error("package_error", e.message, null) }
                             }
@@ -62,6 +77,19 @@ class MainActivity : FlutterActivity() {
                     }
                     "launch" -> result.success(launch(call.argument<String>("package")!!))
                     "uninstall" -> result.success(uninstall(call.argument<String>("package")!!))
+                    "getAutoUpdateConfig" -> result.success(AutoUpdatePrefs.read(this).toMap())
+                    "setAutoUpdateConfig" -> {
+                        val enabled = call.argument<Boolean>("enabled") ?: true
+                        val wifiOnly = call.argument<Boolean>("wifiOnly") ?: true
+                        val chargingOnly = call.argument<Boolean>("chargingOnly") ?: false
+                        AutoUpdatePrefs.writeSettings(this, enabled, wifiOnly, chargingOnly)
+                        AutoUpdateScheduler.sync(this, replace = true)
+                        result.success(AutoUpdatePrefs.read(this).toMap())
+                    }
+                    "runAutoUpdateNow" -> {
+                        AutoUpdateScheduler.runNow(this)
+                        result.success(true)
+                    }
                     else -> result.notImplemented()
                 }
             } catch (e: Exception) {
@@ -76,27 +104,6 @@ class MainActivity : FlutterActivity() {
         super.onDestroy()
     }
 
-    private fun installedVersion(pkg: String): Map<String, Any>? = try {
-        val info = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
-            packageManager.getPackageInfo(pkg, PackageManager.PackageInfoFlags.of(0))
-        } else {
-            @Suppress("DEPRECATION")
-            packageManager.getPackageInfo(pkg, 0)
-        }
-        val code = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) {
-            info.longVersionCode
-        } else {
-            @Suppress("DEPRECATION")
-            info.versionCode.toLong()
-        }
-        mapOf("versionName" to (info.versionName ?: ""), "versionCode" to code)
-    } catch (e: PackageManager.NameNotFoundException) {
-        null
-    }
-
-    private fun canInstall(): Boolean =
-        Build.VERSION.SDK_INT < Build.VERSION_CODES.O || packageManager.canRequestPackageInstalls()
-
     private fun openInstallSettings() {
         val intent = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
             Intent(Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES, Uri.parse("package:$packageName"))
@@ -104,54 +111,6 @@ class MainActivity : FlutterActivity() {
             Intent(Settings.ACTION_SECURITY_SETTINGS)
         }
         startActivity(intent)
-    }
-
-    /**
-     * Streams the APK into a PackageInstaller session and commits it. The outcome
-     * arrives in [InstallResultReceiver] and is forwarded to Dart as `installResult`.
-     * Returns false when the file is missing.
-     */
-    private fun install(path: String, pkg: String): Boolean {
-        val file = File(path)
-        if (!file.exists()) return false
-        val ctx = applicationContext
-        val installer = ctx.packageManager.packageInstaller
-        val params = PackageInstaller.SessionParams(PackageInstaller.SessionParams.MODE_FULL_INSTALL).apply {
-            setAppPackageName(pkg)
-            setSize(file.length())
-            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
-                // Updates of apps this store installed need no dialog (Android 12+).
-                setRequireUserAction(PackageInstaller.SessionParams.USER_ACTION_NOT_REQUIRED)
-            }
-            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
-                // Become the update owner so later updates stay silent (Android 14+).
-                setRequestUpdateOwnership(true)
-            }
-        }
-        val id = installer.createSession(params)
-        val session = installer.openSession(id)
-        try {
-            file.inputStream().use { input ->
-                session.openWrite("base.apk", 0, file.length()).use { out ->
-                    input.copyTo(out)
-                    session.fsync(out)
-                }
-            }
-            val intent = Intent(ctx, InstallResultReceiver::class.java)
-                .setAction(ACTION_INSTALL_RESULT)
-                .putExtra(EXTRA_PACKAGE, pkg)
-            // Mutable: the system adds the status extras.
-            var flags = PendingIntent.FLAG_UPDATE_CURRENT
-            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) flags = flags or PendingIntent.FLAG_MUTABLE
-            val pending = PendingIntent.getBroadcast(ctx, id, intent, flags)
-            session.commit(pending.intentSender)
-        } catch (e: Exception) {
-            session.abandon()
-            throw e
-        } finally {
-            session.close()
-        }
-        return true
     }
 
     private fun launch(pkg: String): Boolean {
@@ -167,13 +126,20 @@ class MainActivity : FlutterActivity() {
     }
 }
 
-/** Receives PackageInstaller session results. */
+/** Receives PackageInstaller session results for foreground and background installs. */
 class InstallResultReceiver : BroadcastReceiver() {
     override fun onReceive(context: Context, intent: Intent) {
         val status = intent.getIntExtra(PackageInstaller.EXTRA_STATUS, PackageInstaller.STATUS_FAILURE)
         val pkg = intent.getStringExtra(MainActivity.EXTRA_PACKAGE) ?: ""
+        val appName = intent.getStringExtra(MainActivity.EXTRA_APP_NAME) ?: pkg
+        val background = intent.getBooleanExtra(MainActivity.EXTRA_BACKGROUND, false)
+
         if (status == PackageInstaller.STATUS_PENDING_USER_ACTION) {
-            // First install (or an update Android wants confirmed): one system dialog.
+            if (background) {
+                // Respect Android 14-16 Background Activity Launch (BAL) restrictions.
+                UpdateNotifications.notifyActionNeeded(context, appName, pkg)
+                return
+            }
             @Suppress("DEPRECATION")
             val confirm = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
                 intent.getParcelableExtra(Intent.EXTRA_INTENT, Intent::class.java)
@@ -185,11 +151,29 @@ class InstallResultReceiver : BroadcastReceiver() {
                 if (runCatching { context.startActivity(confirm) }.isSuccess) return
             }
         }
+
+        if (background && status == PackageInstaller.STATUS_SUCCESS) {
+            UpdateNotifications.notifyUpdated(context, appName, pkg)
+        }
+
+        val rawMsg = intent.getStringExtra(PackageInstaller.EXTRA_STATUS_MESSAGE).orEmpty()
+        val message = rawMsg.ifEmpty {
+            when (status) {
+                PackageInstaller.STATUS_FAILURE_STORAGE -> "Not enough free storage space to install."
+                PackageInstaller.STATUS_FAILURE_CONFLICT -> "Conflicts with an existing app or signing key."
+                PackageInstaller.STATUS_FAILURE_INCOMPATIBLE -> "This APK is not compatible with this device."
+                PackageInstaller.STATUS_FAILURE_INVALID -> "The downloaded APK is invalid or corrupted."
+                PackageInstaller.STATUS_FAILURE_BLOCKED -> "Installation was blocked by Android."
+                PackageInstaller.STATUS_FAILURE_ABORTED -> "Installation aborted."
+                else -> ""
+            }
+        }
+
         val args = mapOf(
             "package" to pkg,
             "success" to (status == PackageInstaller.STATUS_SUCCESS),
             "status" to status,
-            "message" to (intent.getStringExtra(PackageInstaller.EXTRA_STATUS_MESSAGE) ?: ""),
+            "message" to message,
         )
         Handler(Looper.getMainLooper()).post { MainActivity.channel?.invokeMethod("installResult", args) }
     }
