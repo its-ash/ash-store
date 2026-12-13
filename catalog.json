@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-13T11:01:32Z",
+  "fetchedAt": "2026-12-13T11:02:29Z",
   "apps": [
     {
       "repo": "airscope",
@@ -571,15 +571,15 @@
         "listed": true
       },
       "release": {
-        "tag": "v1.0.3",
-        "notes": "**Full Changelog**: https://github.com/its-ash/metal/compare/v1.0.2...v1.0.3",
-        "publishedAt": "2026-11-26T14:58:47Z",
-        "htmlUrl": "https://github.com/its-ash/metal/releases/tag/v1.0.3",
+        "tag": "v1.0.4",
+        "notes": "**Full Changelog**: https://github.com/its-ash/metal/compare/v1.0.3...v1.0.4",
+        "publishedAt": "2026-12-13T11:02:10Z",
+        "htmlUrl": "https://github.com/its-ash/metal/releases/tag/v1.0.4",
         "apkName": "metal.apk",
-        "apkUrl": "https://github.com/its-ash/metal/releases/download/v1.0.3/metal.apk",
-        "apkSize": 48804417,
-        "apkSha256": "96616a67f3fc3dca803135ca2218e5d89026d10257fb4a538d0aba71c0cf3171",
-        "sha256Url": "https://github.com/its-ash/metal/releases/download/v1.0.3/metal.apk.sha256"
+        "apkUrl": "https://github.com/its-ash/metal/releases/download/v1.0.4/metal.apk",
+        "apkSize": 18096071,
+        "apkSha256": "55c877a6e22aede2037701592c6927cb033505ff2e2a669c75a955c2aa362c2c",
+        "sha256Url": "https://github.com/its-ash/metal/releases/download/v1.0.4/metal.apk.sha256"
       }
     },
     {
