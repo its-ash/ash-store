@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-13T11:01:19Z",
+  "fetchedAt": "2026-12-13T11:01:32Z",
   "apps": [
     {
       "repo": "airscope",
@@ -542,15 +542,15 @@
         "listed": true
       },
       "release": {
-        "tag": "v1.0.8",
-        "notes": "**Full Changelog**: https://github.com/its-ash/linkdrop/compare/v1.0.7...v1.0.8",
-        "publishedAt": "2026-12-12T11:04:20Z",
-        "htmlUrl": "https://github.com/its-ash/linkdrop/releases/tag/v1.0.8",
+        "tag": "v1.0.9",
+        "notes": "**Full Changelog**: https://github.com/its-ash/linkdrop/compare/v1.0.8...v1.0.9",
+        "publishedAt": "2026-12-13T11:01:21Z",
+        "htmlUrl": "https://github.com/its-ash/linkdrop/releases/tag/v1.0.9",
         "apkName": "linkdrop.apk",
-        "apkUrl": "https://github.com/its-ash/linkdrop/releases/download/v1.0.8/linkdrop.apk",
-        "apkSize": 59293727,
-        "apkSha256": "b1fa1afdbd37f46bad8593db634a1e30a4c9dca0102b47700548c16f67c97597",
-        "sha256Url": "https://github.com/its-ash/linkdrop/releases/download/v1.0.8/linkdrop.apk.sha256"
+        "apkUrl": "https://github.com/its-ash/linkdrop/releases/download/v1.0.9/linkdrop.apk",
+        "apkSize": 21522761,
+        "apkSha256": "2b4b797025f032a345d2985e98659009504a49baf902526ba4e8a8d6213f23a7",
+        "sha256Url": "https://github.com/its-ash/linkdrop/releases/download/v1.0.9/linkdrop.apk.sha256"
       }
     },
     {
