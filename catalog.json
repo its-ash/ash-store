@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-13T11:06:03Z",
+  "fetchedAt": "2026-12-13T11:06:29Z",
   "apps": [
     {
       "repo": "airscope",
@@ -715,7 +715,17 @@
         "screenshots": [],
         "listed": true
       },
-      "release": null
+      "release": {
+        "tag": "v1.0.1",
+        "notes": "**Full Changelog**: https://github.com/its-ash/path/commits/v1.0.1",
+        "publishedAt": "2026-12-13T11:06:07Z",
+        "htmlUrl": "https://github.com/its-ash/path/releases/tag/v1.0.1",
+        "apkName": "path.apk",
+        "apkUrl": "https://github.com/its-ash/path/releases/download/v1.0.1/path.apk",
+        "apkSize": 16992922,
+        "apkSha256": "354b6a2d670637f83c563a10c90da73b90664aea5079ba12f07ef16a336e24b2",
+        "sha256Url": "https://github.com/its-ash/path/releases/download/v1.0.1/path.apk.sha256"
+      }
     },
     {
       "repo": "pocketlock",
