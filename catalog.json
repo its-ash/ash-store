@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-13T11:03:41Z",
+  "fetchedAt": "2026-12-13T11:04:35Z",
   "apps": [
     {
       "repo": "airscope",
@@ -629,15 +629,15 @@
         "listed": true
       },
       "release": {
-        "tag": "v1.0.4",
-        "notes": "**Full Changelog**: https://github.com/its-ash/netlook/compare/v1.0.3...v1.0.4",
-        "publishedAt": "2026-11-26T15:02:13Z",
-        "htmlUrl": "https://github.com/its-ash/netlook/releases/tag/v1.0.4",
+        "tag": "v1.0.5",
+        "notes": "**Full Changelog**: https://github.com/its-ash/netlook/compare/v1.0.4...v1.0.5",
+        "publishedAt": "2026-12-13T11:04:22Z",
+        "htmlUrl": "https://github.com/its-ash/netlook/releases/tag/v1.0.5",
         "apkName": "netlook.apk",
-        "apkUrl": "https://github.com/its-ash/netlook/releases/download/v1.0.4/netlook.apk",
-        "apkSize": 53151819,
-        "apkSha256": "bd9cce4a4da2f9249ea512716fbd3bce819f684ad796e1a098aa70333e00db5c",
-        "sha256Url": "https://github.com/its-ash/netlook/releases/download/v1.0.4/netlook.apk.sha256"
+        "apkUrl": "https://github.com/its-ash/netlook/releases/download/v1.0.5/netlook.apk",
+        "apkSize": 19609041,
+        "apkSha256": "d50e47f8021e20de72d7177706d8b6dd192ff6f56b7c4dcca8f3b4ac513fe15c",
+        "sha256Url": "https://github.com/its-ash/netlook/releases/download/v1.0.5/netlook.apk.sha256"
       }
     },
     {
