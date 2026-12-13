@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-13T10:48:52Z",
+  "fetchedAt": "2026-12-13T10:49:23Z",
   "apps": [
     {
       "repo": "airscope",
@@ -223,15 +223,15 @@
         "listed": true
       },
       "release": {
-        "tag": "v1.0.2",
-        "notes": "**Full Changelog**: https://github.com/its-ash/countdown/compare/v1.0.1...v1.0.2",
-        "publishedAt": "2026-11-26T14:37:09Z",
-        "htmlUrl": "https://github.com/its-ash/countdown/releases/tag/v1.0.2",
+        "tag": "v1.0.3",
+        "notes": "**Full Changelog**: https://github.com/its-ash/countdown/compare/v1.0.2...v1.0.3",
+        "publishedAt": "2026-12-13T10:49:07Z",
+        "htmlUrl": "https://github.com/its-ash/countdown/releases/tag/v1.0.3",
         "apkName": "countdown.apk",
-        "apkUrl": "https://github.com/its-ash/countdown/releases/download/v1.0.2/countdown.apk",
-        "apkSize": 53408465,
-        "apkSha256": "e72a4c0b97f1d86f5dc024d98ef71d23c552d5dc538c8ea81ecb86595a854d8e",
-        "sha256Url": "https://github.com/its-ash/countdown/releases/download/v1.0.2/countdown.apk.sha256"
+        "apkUrl": "https://github.com/its-ash/countdown/releases/download/v1.0.3/countdown.apk",
+        "apkSize": 19570775,
+        "apkSha256": "23042b7d09064b62f08e7ddddc3913d5b7d9b8ae9eb428fc6b5b26cf36235a92",
+        "sha256Url": "https://github.com/its-ash/countdown/releases/download/v1.0.3/countdown.apk.sha256"
       }
     },
     {
