@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-13T10:47:44Z",
+  "fetchedAt": "2026-12-13T10:48:52Z",
   "apps": [
     {
       "repo": "airscope",
@@ -194,15 +194,15 @@
         "listed": true
       },
       "release": {
-        "tag": "v1.0.7",
-        "notes": "**Full Changelog**: https://github.com/its-ash/clipcode/compare/v1.0.6...v1.0.7",
-        "publishedAt": "2026-11-26T14:35:55Z",
-        "htmlUrl": "https://github.com/its-ash/clipcode/releases/tag/v1.0.7",
+        "tag": "v1.0.8",
+        "notes": "**Full Changelog**: https://github.com/its-ash/clipcode/compare/v1.0.7...v1.0.8",
+        "publishedAt": "2026-12-13T10:48:34Z",
+        "htmlUrl": "https://github.com/its-ash/clipcode/releases/tag/v1.0.8",
         "apkName": "clipcode.apk",
-        "apkUrl": "https://github.com/its-ash/clipcode/releases/download/v1.0.7/clipcode.apk",
-        "apkSize": 52782197,
-        "apkSha256": "82531a74fed6075d9ffca73361d9aeeea5ae7e7620133951aec6409cf4759af2",
-        "sha256Url": "https://github.com/its-ash/clipcode/releases/download/v1.0.7/clipcode.apk.sha256"
+        "apkUrl": "https://github.com/its-ash/clipcode/releases/download/v1.0.8/clipcode.apk",
+        "apkSize": 19729827,
+        "apkSha256": "e12fbf03be3aaa5be6bb18c0207c8801910426c36543423e6e2ce47fc4f9a660",
+        "sha256Url": "https://github.com/its-ash/clipcode/releases/download/v1.0.8/clipcode.apk.sha256"
       }
     },
     {
