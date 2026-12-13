@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-13T10:46:58Z",
+  "fetchedAt": "2026-12-13T10:47:44Z",
   "apps": [
     {
       "repo": "airscope",
@@ -165,15 +165,15 @@
         "listed": true
       },
       "release": {
-        "tag": "v1.0.3",
-        "notes": "**Full Changelog**: https://github.com/its-ash/clicker/compare/v1.0.2...v1.0.3",
-        "publishedAt": "2026-11-26T14:34:28Z",
-        "htmlUrl": "https://github.com/its-ash/clicker/releases/tag/v1.0.3",
+        "tag": "v1.0.4",
+        "notes": "**Full Changelog**: https://github.com/its-ash/clicker/compare/v1.0.3...v1.0.4",
+        "publishedAt": "2026-12-13T10:47:30Z",
+        "htmlUrl": "https://github.com/its-ash/clicker/releases/tag/v1.0.4",
         "apkName": "clicker.apk",
-        "apkUrl": "https://github.com/its-ash/clicker/releases/download/v1.0.3/clicker.apk",
-        "apkSize": 53252709,
-        "apkSha256": "f7b2a90010dd74d65839c730e555d8c9cec20fa62d44beb38d5986f5ee2d7f28",
-        "sha256Url": "https://github.com/its-ash/clicker/releases/download/v1.0.3/clicker.apk.sha256"
+        "apkUrl": "https://github.com/its-ash/clicker/releases/download/v1.0.4/clicker.apk",
+        "apkSize": 20217835,
+        "apkSha256": "6399fa27ce61b1799fc26c841621509a8c2a4916e0e1cc3b235bdce3f6f58334",
+        "sha256Url": "https://github.com/its-ash/clicker/releases/download/v1.0.4/clicker.apk.sha256"
       }
     },
     {
