@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-13T11:09:50Z",
+  "fetchedAt": "2026-12-13T11:11:26Z",
   "apps": [
     {
       "repo": "airscope",
@@ -803,15 +803,15 @@
         "listed": true
       },
       "release": {
-        "tag": "v1.0.8",
-        "notes": "**Full Changelog**: https://github.com/its-ash/recoverx/compare/v1.0.7...v1.0.8",
-        "publishedAt": "2026-11-26T15:11:35Z",
-        "htmlUrl": "https://github.com/its-ash/recoverx/releases/tag/v1.0.8",
+        "tag": "v1.0.9",
+        "notes": "**Full Changelog**: https://github.com/its-ash/recoverx/compare/v1.0.8...v1.0.9",
+        "publishedAt": "2026-12-13T11:10:58Z",
+        "htmlUrl": "https://github.com/its-ash/recoverx/releases/tag/v1.0.9",
         "apkName": "recoverx.apk",
-        "apkUrl": "https://github.com/its-ash/recoverx/releases/download/v1.0.8/recoverx.apk",
+        "apkUrl": "https://github.com/its-ash/recoverx/releases/download/v1.0.9/recoverx.apk",
         "apkSize": 63333552,
-        "apkSha256": "f3d3d2bc3fb1f509e820a40543dac9266c4b44b2214fd13c8b84bf29c2eb7b42",
-        "sha256Url": "https://github.com/its-ash/recoverx/releases/download/v1.0.8/recoverx.apk.sha256"
+        "apkSha256": "c570bbde671aec7c1854f5cc3898cbf92ec37c3639200ee0955e16be4c31d934",
+        "sha256Url": "https://github.com/its-ash/recoverx/releases/download/v1.0.9/recoverx.apk.sha256"
       }
     },
     {
@@ -861,15 +861,15 @@
         "listed": true
       },
       "release": {
-        "tag": "v1.0.3",
-        "notes": "**Full Changelog**: https://github.com/its-ash/seek/compare/v1.0.2...v1.0.3",
-        "publishedAt": "2026-11-26T15:14:51Z",
-        "htmlUrl": "https://github.com/its-ash/seek/releases/tag/v1.0.3",
+        "tag": "v1.0.4",
+        "notes": "**Full Changelog**: https://github.com/its-ash/seek/compare/v1.0.3...v1.0.4",
+        "publishedAt": "2026-12-13T11:11:03Z",
+        "htmlUrl": "https://github.com/its-ash/seek/releases/tag/v1.0.4",
         "apkName": "seek.apk",
-        "apkUrl": "https://github.com/its-ash/seek/releases/download/v1.0.3/seek.apk",
-        "apkSize": 48631749,
-        "apkSha256": "0f0e0f447855566d23e5f2a38b5e97977b167e64d69723aac725f976e31388ca",
-        "sha256Url": "https://github.com/its-ash/seek/releases/download/v1.0.3/seek.apk.sha256"
+        "apkUrl": "https://github.com/its-ash/seek/releases/download/v1.0.4/seek.apk",
+        "apkSize": 18054475,
+        "apkSha256": "59ee5b076416aa891a6d4c7563f22d2f830c75b98ccc9c996f019d14a8fecf65",
+        "sha256Url": "https://github.com/its-ash/seek/releases/download/v1.0.4/seek.apk.sha256"
       }
     },
     {
