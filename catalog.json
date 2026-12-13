@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-13T11:26:32Z",
+  "fetchedAt": "2026-12-13T11:48:51Z",
   "apps": [
     {
       "repo": "airscope",
@@ -435,6 +435,35 @@
         "apkSize": 19305963,
         "apkSha256": "ca738339750533054e07a8d7aa60db509b833b91cbc2d9a0447b7aad7e48c214",
         "sha256Url": "https://github.com/its-ash/kamp/releases/download/v1.0.3/kamp.apk.sha256"
+      }
+    },
+    {
+      "repo": "kaya",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/kaya",
+      "stars": 0,
+      "manifest": {
+        "id": "kaya",
+        "name": "Kaya",
+        "package": "com.itsash.kaya",
+        "tagline": "Interactive human body symptom checker with visual zoom and offline English & Hindi decision trees.",
+        "description": "Kaya is an offline-first interactive symptom checker in English and Hindi. Tap any region on the 3D human body (front or back) to zoom smoothly into sub-parts, answer guided visual symptom questions through a structured decision tree, and view clear explanations, safe home care tips, specialist recommendations, and emergency red-flag alerts. All checks stay private on your device.",
+        "category": "Health",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://kaya.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.1",
+        "notes": "**Full Changelog**: https://github.com/its-ash/kaya/commits/v1.0.1",
+        "publishedAt": "2026-12-13T11:48:37Z",
+        "htmlUrl": "https://github.com/its-ash/kaya/releases/tag/v1.0.1",
+        "apkName": "kaya.apk",
+        "apkUrl": "https://github.com/its-ash/kaya/releases/download/v1.0.1/kaya.apk",
+        "apkSize": 20936979,
+        "apkSha256": "846392ded93a76b08cfde6ba48abc055898dc4c19e4c907ca31a01e586ab1d78",
+        "sha256Url": "https://github.com/its-ash/kaya/releases/download/v1.0.1/kaya.apk.sha256"
       }
     },
     {
