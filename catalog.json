@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-13T11:04:35Z",
+  "fetchedAt": "2026-12-13T11:06:03Z",
   "apps": [
     {
       "repo": "airscope",
@@ -687,15 +687,15 @@
         "listed": true
       },
       "release": {
-        "tag": "v1.0.6",
-        "notes": "**Full Changelog**: https://github.com/its-ash/panchang/compare/v1.0.5...v1.0.6",
-        "publishedAt": "2026-11-26T15:04:50Z",
-        "htmlUrl": "https://github.com/its-ash/panchang/releases/tag/v1.0.6",
+        "tag": "v1.0.7",
+        "notes": "**Full Changelog**: https://github.com/its-ash/panchang/compare/v1.0.6...v1.0.7",
+        "publishedAt": "2026-12-13T11:05:44Z",
+        "htmlUrl": "https://github.com/its-ash/panchang/releases/tag/v1.0.7",
         "apkName": "panchang.apk",
-        "apkUrl": "https://github.com/its-ash/panchang/releases/download/v1.0.6/panchang.apk",
-        "apkSize": 53650872,
-        "apkSha256": "a98d18e54bc3ad3372167b9f862b3a7c8043d8c7af0396a1dadfa8510caf2b28",
-        "sha256Url": "https://github.com/its-ash/panchang/releases/download/v1.0.6/panchang.apk.sha256"
+        "apkUrl": "https://github.com/its-ash/panchang/releases/download/v1.0.7/panchang.apk",
+        "apkSize": 19796798,
+        "apkSha256": "55d428175907ceb77201faa355a19201080153d0e8c3f02ba26e5c7081787b5d",
+        "sha256Url": "https://github.com/its-ash/panchang/releases/download/v1.0.7/panchang.apk.sha256"
       }
     },
     {
