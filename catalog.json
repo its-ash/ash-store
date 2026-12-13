@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-13T11:15:01Z",
+  "fetchedAt": "2026-12-13T11:15:59Z",
   "apps": [
     {
       "repo": "airscope",
@@ -1035,15 +1035,15 @@
         "listed": true
       },
       "release": {
-        "tag": "v1.0.5",
-        "notes": "**Full Changelog**: https://github.com/its-ash/tidy/compare/v1.0.4...v1.0.5",
-        "publishedAt": "2026-11-26T15:21:58Z",
-        "htmlUrl": "https://github.com/its-ash/tidy/releases/tag/v1.0.5",
+        "tag": "v1.0.6",
+        "notes": "**Full Changelog**: https://github.com/its-ash/tidy/compare/v1.0.5...v1.0.6",
+        "publishedAt": "2026-12-13T11:15:43Z",
+        "htmlUrl": "https://github.com/its-ash/tidy/releases/tag/v1.0.6",
         "apkName": "tidy.apk",
-        "apkUrl": "https://github.com/its-ash/tidy/releases/download/v1.0.5/tidy.apk",
-        "apkSize": 50540145,
-        "apkSha256": "248874726e715cde9e5423501e41a0dce60902b327a39f91f6893f5dd65a2521",
-        "sha256Url": "https://github.com/its-ash/tidy/releases/download/v1.0.5/tidy.apk.sha256"
+        "apkUrl": "https://github.com/its-ash/tidy/releases/download/v1.0.6/tidy.apk",
+        "apkSize": 18619383,
+        "apkSha256": "8ff8b0eda652eb7d42bb4eb170a297979e8c9ace055ae2da1d33665f8e5d1db6",
+        "sha256Url": "https://github.com/its-ash/tidy/releases/download/v1.0.6/tidy.apk.sha256"
       }
     },
     {
