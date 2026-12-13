@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-13T11:12:15Z",
+  "fetchedAt": "2026-12-13T11:13:12Z",
   "apps": [
     {
       "repo": "airscope",
@@ -919,15 +919,15 @@
         "listed": true
       },
       "release": {
-        "tag": "v1.0.6",
-        "notes": "**Full Changelog**: https://github.com/its-ash/sift/compare/v1.0.5...v1.0.6",
-        "publishedAt": "2026-11-26T15:17:05Z",
-        "htmlUrl": "https://github.com/its-ash/sift/releases/tag/v1.0.6",
+        "tag": "v1.0.7",
+        "notes": "**Full Changelog**: https://github.com/its-ash/sift/compare/v1.0.6...v1.0.7",
+        "publishedAt": "2026-12-13T11:12:56Z",
+        "htmlUrl": "https://github.com/its-ash/sift/releases/tag/v1.0.7",
         "apkName": "sift.apk",
-        "apkUrl": "https://github.com/its-ash/sift/releases/download/v1.0.6/sift.apk",
-        "apkSize": 49535309,
-        "apkSha256": "28081999c6a6a70c312187afcf55a0a39a3805e6980e54680b0f06055c4d5932",
-        "sha256Url": "https://github.com/its-ash/sift/releases/download/v1.0.6/sift.apk.sha256"
+        "apkUrl": "https://github.com/its-ash/sift/releases/download/v1.0.7/sift.apk",
+        "apkSize": 18335443,
+        "apkSha256": "d02d683d0ee44dacd4e1fb9a4f7b03a26da5638eb2ad54c8e2e97d131fcbbefa",
+        "sha256Url": "https://github.com/its-ash/sift/releases/download/v1.0.7/sift.apk.sha256"
       }
     },
     {
