@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-13T11:18:25Z",
+  "fetchedAt": "2026-12-13T11:18:51Z",
   "apps": [
     {
       "repo": "airscope",
@@ -1151,15 +1151,15 @@
         "listed": true
       },
       "release": {
-        "tag": "v1.0.4",
-        "notes": "**Full Changelog**: https://github.com/its-ash/watchman/compare/v1.0.3...v1.0.4",
-        "publishedAt": "2026-11-26T15:28:04Z",
-        "htmlUrl": "https://github.com/its-ash/watchman/releases/tag/v1.0.4",
+        "tag": "v1.0.5",
+        "notes": "**Full Changelog**: https://github.com/its-ash/watchman/compare/v1.0.4...v1.0.5",
+        "publishedAt": "2026-12-13T11:18:37Z",
+        "htmlUrl": "https://github.com/its-ash/watchman/releases/tag/v1.0.5",
         "apkName": "watchman.apk",
-        "apkUrl": "https://github.com/its-ash/watchman/releases/download/v1.0.4/watchman.apk",
-        "apkSize": 53577156,
-        "apkSha256": "9735caf2313388aaf856aa3e47c91bfd44d5e08c713eaff2e68ac4b7254c3e5a",
-        "sha256Url": "https://github.com/its-ash/watchman/releases/download/v1.0.4/watchman.apk.sha256"
+        "apkUrl": "https://github.com/its-ash/watchman/releases/download/v1.0.5/watchman.apk",
+        "apkSize": 19907754,
+        "apkSha256": "442b56dbd447fd97ab06e9436784ca769df9c47702225216e5209f77a20e500b",
+        "sha256Url": "https://github.com/its-ash/watchman/releases/download/v1.0.5/watchman.apk.sha256"
       }
     },
     {
