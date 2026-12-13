@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-13T11:08:01Z",
+  "fetchedAt": "2026-12-13T11:09:50Z",
   "apps": [
     {
       "repo": "airscope",
@@ -832,15 +832,15 @@
         "listed": true
       },
       "release": {
-        "tag": "v1.0.10",
-        "notes": "**Full Changelog**: https://github.com/its-ash/scanbox/compare/v1.0.9...v1.0.10",
-        "publishedAt": "2026-11-26T15:13:49Z",
-        "htmlUrl": "https://github.com/its-ash/scanbox/releases/tag/v1.0.10",
+        "tag": "v1.0.11",
+        "notes": "**Full Changelog**: https://github.com/its-ash/scanbox/compare/v1.0.10...v1.0.11",
+        "publishedAt": "2026-12-13T11:09:33Z",
+        "htmlUrl": "https://github.com/its-ash/scanbox/releases/tag/v1.0.11",
         "apkName": "scanbox.apk",
-        "apkUrl": "https://github.com/its-ash/scanbox/releases/download/v1.0.10/scanbox.apk",
-        "apkSize": 93668874,
-        "apkSha256": "f802c39152b8702c40c160e73c4e06713a6eeb4326ffe7229dbe6928dab0bc79",
-        "sha256Url": "https://github.com/its-ash/scanbox/releases/download/v1.0.10/scanbox.apk.sha256"
+        "apkUrl": "https://github.com/its-ash/scanbox/releases/download/v1.0.11/scanbox.apk",
+        "apkSize": 54117616,
+        "apkSha256": "e54b134d9033884c50cd424fcb270357ca88dace2b097355e9c29cb737aae076",
+        "sha256Url": "https://github.com/its-ash/scanbox/releases/download/v1.0.11/scanbox.apk.sha256"
       }
     },
     {
