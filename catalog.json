@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-13T10:54:49Z",
+  "fetchedAt": "2026-12-13T10:57:12Z",
   "apps": [
     {
       "repo": "airscope",
@@ -397,15 +397,15 @@
         "listed": true
       },
       "release": {
-        "tag": "v1.0.3",
-        "notes": "**Full Changelog**: https://github.com/its-ash/iconx/compare/v1.0.2...v1.0.3",
-        "publishedAt": "2026-11-26T14:49:30Z",
-        "htmlUrl": "https://github.com/its-ash/iconx/releases/tag/v1.0.3",
+        "tag": "v1.0.4",
+        "notes": "**Full Changelog**: https://github.com/its-ash/iconx/compare/v1.0.3...v1.0.4",
+        "publishedAt": "2026-12-13T10:56:56Z",
+        "htmlUrl": "https://github.com/its-ash/iconx/releases/tag/v1.0.4",
         "apkName": "iconx.apk",
-        "apkUrl": "https://github.com/its-ash/iconx/releases/download/v1.0.3/iconx.apk",
-        "apkSize": 52414211,
-        "apkSha256": "7a6466b969b69edbad0348c0501ae1df4c8e77b377c461c42a5654aec51cc92a",
-        "sha256Url": "https://github.com/its-ash/iconx/releases/download/v1.0.3/iconx.apk.sha256"
+        "apkUrl": "https://github.com/its-ash/iconx/releases/download/v1.0.4/iconx.apk",
+        "apkSize": 19428489,
+        "apkSha256": "250c2ee72f183e74f068319dec2945cf0158569586ed67fe79bd1275ea27072f",
+        "sha256Url": "https://github.com/its-ash/iconx/releases/download/v1.0.4/iconx.apk.sha256"
       }
     },
     {
@@ -426,15 +426,15 @@
         "listed": true
       },
       "release": {
-        "tag": "v1.0.2",
-        "notes": "**Full Changelog**: https://github.com/its-ash/kamp/compare/v1.0.1...v1.0.2",
-        "publishedAt": "2026-11-26T14:51:01Z",
-        "htmlUrl": "https://github.com/its-ash/kamp/releases/tag/v1.0.2",
+        "tag": "v1.0.3",
+        "notes": "**Full Changelog**: https://github.com/its-ash/kamp/compare/v1.0.2...v1.0.3",
+        "publishedAt": "2026-12-13T10:56:54Z",
+        "htmlUrl": "https://github.com/its-ash/kamp/releases/tag/v1.0.3",
         "apkName": "kamp.apk",
-        "apkUrl": "https://github.com/its-ash/kamp/releases/download/v1.0.2/kamp.apk",
-        "apkSize": 52635749,
-        "apkSha256": "70f7c24a2bef06bc56d3108d38136825a826dbde659ab9f82a7bbf8ef61ac361",
-        "sha256Url": "https://github.com/its-ash/kamp/releases/download/v1.0.2/kamp.apk.sha256"
+        "apkUrl": "https://github.com/its-ash/kamp/releases/download/v1.0.3/kamp.apk",
+        "apkSize": 19305963,
+        "apkSha256": "ca738339750533054e07a8d7aa60db509b833b91cbc2d9a0447b7aad7e48c214",
+        "sha256Url": "https://github.com/its-ash/kamp/releases/download/v1.0.3/kamp.apk.sha256"
       }
     },
     {
