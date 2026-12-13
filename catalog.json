@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-13T11:00:23Z",
+  "fetchedAt": "2026-12-13T11:01:19Z",
   "apps": [
     {
       "repo": "airscope",
@@ -513,15 +513,15 @@
         "listed": true
       },
       "release": {
-        "tag": "v1.0.5",
-        "notes": "**Full Changelog**: https://github.com/its-ash/levelr/compare/v1.0.4...v1.0.5",
-        "publishedAt": "2026-11-26T14:55:23Z",
-        "htmlUrl": "https://github.com/its-ash/levelr/releases/tag/v1.0.5",
+        "tag": "v1.0.6",
+        "notes": "**Full Changelog**: https://github.com/its-ash/levelr/compare/v1.0.5...v1.0.6",
+        "publishedAt": "2026-12-13T11:01:04Z",
+        "htmlUrl": "https://github.com/its-ash/levelr/releases/tag/v1.0.6",
         "apkName": "levelr.apk",
-        "apkUrl": "https://github.com/its-ash/levelr/releases/download/v1.0.5/levelr.apk",
-        "apkSize": 50400589,
-        "apkSha256": "b0aeaae461eb5775bb9888a98f7849ebbda369e8621457dcbed3a42a694ed544",
-        "sha256Url": "https://github.com/its-ash/levelr/releases/download/v1.0.5/levelr.apk.sha256"
+        "apkUrl": "https://github.com/its-ash/levelr/releases/download/v1.0.6/levelr.apk",
+        "apkSize": 18627283,
+        "apkSha256": "4d2006f01e58849d0d8994a7f8130c5351d90f026d52b8c0725f101fbc8ed8cc",
+        "sha256Url": "https://github.com/its-ash/levelr/releases/download/v1.0.6/levelr.apk.sha256"
       }
     },
     {
