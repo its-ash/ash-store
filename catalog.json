@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-13T11:18:51Z",
+  "fetchedAt": "2026-12-13T11:19:49Z",
   "apps": [
     {
       "repo": "airscope",
@@ -107,15 +107,15 @@
         "listed": true
       },
       "release": {
-        "tag": "v1.0.2",
-        "notes": "**Full Changelog**: https://github.com/its-ash/bolo/compare/v1.0.1...v1.0.2",
-        "publishedAt": "2026-11-26T14:33:17Z",
-        "htmlUrl": "https://github.com/its-ash/bolo/releases/tag/v1.0.2",
+        "tag": "v1.0.3",
+        "notes": "**Full Changelog**: https://github.com/its-ash/bolo/compare/v1.0.2...v1.0.3",
+        "publishedAt": "2026-12-13T11:19:29Z",
+        "htmlUrl": "https://github.com/its-ash/bolo/releases/tag/v1.0.3",
         "apkName": "bolo.apk",
-        "apkUrl": "https://github.com/its-ash/bolo/releases/download/v1.0.2/bolo.apk",
-        "apkSize": 52354289,
-        "apkSha256": "932491e69e52d3977f7d3a3d79f0ad6cbc190f11a8eec0e8263156deb29cbd75",
-        "sha256Url": "https://github.com/its-ash/bolo/releases/download/v1.0.2/bolo.apk.sha256"
+        "apkUrl": "https://github.com/its-ash/bolo/releases/download/v1.0.3/bolo.apk",
+        "apkSize": 19549555,
+        "apkSha256": "57a2e84002008809511967e29b1c46536fe995423e996db20f5f924876432c2b",
+        "sha256Url": "https://github.com/its-ash/bolo/releases/download/v1.0.3/bolo.apk.sha256"
       }
     },
     {
