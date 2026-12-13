@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-13T11:21:18Z",
+  "fetchedAt": "2026-12-13T11:22:48Z",
   "apps": [
     {
       "repo": "airscope",
@@ -127,7 +127,7 @@
         "id": "card",
         "name": "Card",
         "package": "com.itsash.card",
-        "tagline": "Offline encrypted wallet for credit cards, Aadhaar, and PAN with on-device OCR & 55 bank designs.",
+        "tagline": "Offline encrypted wallet for credit cards, Aadhaar, and PAN with on-device OCR & 111 bank cards.",
         "description": "Card is an offline, fingerprint-locked Android wallet for your credit cards, debit cards, Aadhaar, and PAN cards. Scan any card with your camera to auto-read the number, expiry, holder name, and official bank card image on-device, confirm before saving, and keep encrypted front and back photos inside the app. Scroll effortlessly through all your cards in a 3D cylindrical vertical roll with an A–Z alphabet rail or Wallet stack view, search instantly, copy numbers with sensitive clipboard auto-clear, and back up with passphrase-encrypted .cardvault files. No account, no cloud, no tracking.",
         "category": "Security",
         "icon": "assets/icon/logo-1024.png",
@@ -658,15 +658,15 @@
         "listed": true
       },
       "release": {
-        "tag": "v1.0.4",
-        "notes": "**Full Changelog**: https://github.com/its-ash/netshield/compare/v1.0.3...v1.0.4",
-        "publishedAt": "2026-11-26T15:03:31Z",
-        "htmlUrl": "https://github.com/its-ash/netshield/releases/tag/v1.0.4",
+        "tag": "v1.0.5",
+        "notes": "**Full Changelog**: https://github.com/its-ash/netshield/compare/v1.0.4...v1.0.5",
+        "publishedAt": "2026-12-13T11:22:31Z",
+        "htmlUrl": "https://github.com/its-ash/netshield/releases/tag/v1.0.5",
         "apkName": "netshield.apk",
-        "apkUrl": "https://github.com/its-ash/netshield/releases/download/v1.0.4/netshield.apk",
-        "apkSize": 52646349,
-        "apkSha256": "10c8e60d85aed61b9f5f383f9393b0bf1e39ca3e8d1e7e4e71a0c49d4c3c3be2",
-        "sha256Url": "https://github.com/its-ash/netshield/releases/download/v1.0.4/netshield.apk.sha256"
+        "apkUrl": "https://github.com/its-ash/netshield/releases/download/v1.0.5/netshield.apk",
+        "apkSize": 19366195,
+        "apkSha256": "1c221e8b34e11fac64618c4e684f08df633809cbdf530ceef30f83d541ac28e1",
+        "sha256Url": "https://github.com/its-ash/netshield/releases/download/v1.0.5/netshield.apk.sha256"
       }
     },
     {
