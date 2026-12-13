@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-13T11:14:35Z",
+  "fetchedAt": "2026-12-13T11:15:01Z",
   "apps": [
     {
       "repo": "airscope",
@@ -1006,15 +1006,15 @@
         "listed": true
       },
       "release": {
-        "tag": "v1.0.3",
-        "notes": "**Full Changelog**: https://github.com/its-ash/talkie/compare/v1.0.2...v1.0.3",
-        "publishedAt": "2026-11-26T15:20:42Z",
-        "htmlUrl": "https://github.com/its-ash/talkie/releases/tag/v1.0.3",
+        "tag": "v1.0.4",
+        "notes": "**Full Changelog**: https://github.com/its-ash/talkie/compare/v1.0.3...v1.0.4",
+        "publishedAt": "2026-12-13T11:14:47Z",
+        "htmlUrl": "https://github.com/its-ash/talkie/releases/tag/v1.0.4",
         "apkName": "talkie.apk",
-        "apkUrl": "https://github.com/its-ash/talkie/releases/download/v1.0.3/talkie.apk",
-        "apkSize": 51451885,
-        "apkSha256": "4314f180ba26be6fde4e5adaa813059f9881854dc8162f4b6395a8f144e3303a",
-        "sha256Url": "https://github.com/its-ash/talkie/releases/download/v1.0.3/talkie.apk.sha256"
+        "apkUrl": "https://github.com/its-ash/talkie/releases/download/v1.0.4/talkie.apk",
+        "apkSize": 18941299,
+        "apkSha256": "dba8eb37e7448e2c7dff84b250c134fb15a13e6efa29b059dca2d1c0b99a9c68",
+        "sha256Url": "https://github.com/its-ash/talkie/releases/download/v1.0.4/talkie.apk.sha256"
       }
     },
     {
