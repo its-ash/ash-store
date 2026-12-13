@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-13T11:16:37Z",
+  "fetchedAt": "2026-12-13T11:17:33Z",
   "apps": [
     {
       "repo": "airscope",
@@ -1093,15 +1093,15 @@
         "listed": true
       },
       "release": {
-        "tag": "v1.0.2",
-        "notes": "**Full Changelog**: https://github.com/its-ash/uth/compare/v1.0.1...v1.0.2",
-        "publishedAt": "2026-11-26T15:25:04Z",
-        "htmlUrl": "https://github.com/its-ash/uth/releases/tag/v1.0.2",
+        "tag": "v1.0.3",
+        "notes": "**Full Changelog**: https://github.com/its-ash/uth/compare/v1.0.2...v1.0.3",
+        "publishedAt": "2026-12-13T11:17:20Z",
+        "htmlUrl": "https://github.com/its-ash/uth/releases/tag/v1.0.3",
         "apkName": "uth.apk",
-        "apkUrl": "https://github.com/its-ash/uth/releases/download/v1.0.2/uth.apk",
-        "apkSize": 68900527,
-        "apkSha256": "ae6b075ef3ea87ef89706679611c96a3312cadab2242616f356151c5b4527558",
-        "sha256Url": "https://github.com/its-ash/uth/releases/download/v1.0.2/uth.apk.sha256"
+        "apkUrl": "https://github.com/its-ash/uth/releases/download/v1.0.3/uth.apk",
+        "apkSize": 35460501,
+        "apkSha256": "1f24693aec9132b73abdadebf996891d770d3abcb1312b5ea726ece878aeb4fa",
+        "sha256Url": "https://github.com/its-ash/uth/releases/download/v1.0.3/uth.apk.sha256"
       }
     },
     {
