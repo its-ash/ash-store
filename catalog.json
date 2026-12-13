@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-13T10:30:57Z",
+  "fetchedAt": "2026-12-13T10:44:16Z",
   "apps": [
     {
       "repo": "airscope",
@@ -49,15 +49,15 @@
         "listed": true
       },
       "release": {
-        "tag": "v1.0.7",
-        "notes": "**Full Changelog**: https://github.com/its-ash/ash-store/compare/v1.0.6...v1.0.7",
-        "publishedAt": "2026-11-26T14:30:46Z",
-        "htmlUrl": "https://github.com/its-ash/ash-store/releases/tag/v1.0.7",
+        "tag": "v1.0.8",
+        "notes": "**Full Changelog**: https://github.com/its-ash/ash-store/compare/v1.0.7...v1.0.8",
+        "publishedAt": "2026-12-13T10:44:00Z",
+        "htmlUrl": "https://github.com/its-ash/ash-store/releases/tag/v1.0.8",
         "apkName": "ash-store.apk",
-        "apkUrl": "https://github.com/its-ash/ash-store/releases/download/v1.0.7/ash-store.apk",
-        "apkSize": 54540166,
-        "apkSha256": "c89cb519a50f072edcf4a0dbb1c63e90c62415c3ce40584d08cbf83e1f894173",
-        "sha256Url": "https://github.com/its-ash/ash-store/releases/download/v1.0.7/ash-store.apk.sha256"
+        "apkUrl": "https://github.com/its-ash/ash-store/releases/download/v1.0.8/ash-store.apk",
+        "apkSize": 20233637,
+        "apkSha256": "369d914ee5d5a4e8f8330d30910eb9991c6284bbc26b54ea5c7098348042abdf",
+        "sha256Url": "https://github.com/its-ash/ash-store/releases/download/v1.0.8/ash-store.apk.sha256"
       }
     },
     {
