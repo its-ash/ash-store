@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-13T11:06:29Z",
+  "fetchedAt": "2026-12-13T11:07:33Z",
   "apps": [
     {
       "repo": "airscope",
@@ -745,15 +745,15 @@
         "listed": true
       },
       "release": {
-        "tag": "v1.0.5",
-        "notes": "**Full Changelog**: https://github.com/its-ash/pocketlock/compare/v1.0.4...v1.0.5",
-        "publishedAt": "2026-11-26T15:06:47Z",
-        "htmlUrl": "https://github.com/its-ash/pocketlock/releases/tag/v1.0.5",
+        "tag": "v1.0.6",
+        "notes": "**Full Changelog**: https://github.com/its-ash/pocketlock/compare/v1.0.5...v1.0.6",
+        "publishedAt": "2026-12-13T11:07:19Z",
+        "htmlUrl": "https://github.com/its-ash/pocketlock/releases/tag/v1.0.6",
         "apkName": "pocketlock.apk",
-        "apkUrl": "https://github.com/its-ash/pocketlock/releases/download/v1.0.5/pocketlock.apk",
-        "apkSize": 55205675,
-        "apkSha256": "e1f4908ba16c6fd2fbbe9f83c863922af10b4fbba6708a4a99ec43043c6f08b4",
-        "sha256Url": "https://github.com/its-ash/pocketlock/releases/download/v1.0.5/pocketlock.apk.sha256"
+        "apkUrl": "https://github.com/its-ash/pocketlock/releases/download/v1.0.6/pocketlock.apk",
+        "apkSize": 20401329,
+        "apkSha256": "872f529ef2b2d23dc0b4738a1c3875944e29fd02d8d664acf8dc3a0804563ca5",
+        "sha256Url": "https://github.com/its-ash/pocketlock/releases/download/v1.0.6/pocketlock.apk.sha256"
       }
     },
     {
