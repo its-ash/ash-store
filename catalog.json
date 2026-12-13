@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-13T11:02:29Z",
+  "fetchedAt": "2026-12-13T11:03:41Z",
   "apps": [
     {
       "repo": "airscope",
@@ -600,15 +600,15 @@
         "listed": true
       },
       "release": {
-        "tag": "v1.0.4",
-        "notes": "**Full Changelog**: https://github.com/its-ash/moon-locator/compare/v1.0.3...v1.0.4",
-        "publishedAt": "2026-11-26T15:00:52Z",
-        "htmlUrl": "https://github.com/its-ash/moon-locator/releases/tag/v1.0.4",
+        "tag": "v1.0.5",
+        "notes": "**Full Changelog**: https://github.com/its-ash/moon-locator/compare/v1.0.4...v1.0.5",
+        "publishedAt": "2026-12-13T11:03:27Z",
+        "htmlUrl": "https://github.com/its-ash/moon-locator/releases/tag/v1.0.5",
         "apkName": "moon-locator.apk",
-        "apkUrl": "https://github.com/its-ash/moon-locator/releases/download/v1.0.4/moon-locator.apk",
-        "apkSize": 54852155,
-        "apkSha256": "342222c079bd7eeaad3c61e0bbda2f44b744f0140c5be14e2c2d94a9f56345d5",
-        "sha256Url": "https://github.com/its-ash/moon-locator/releases/download/v1.0.4/moon-locator.apk.sha256"
+        "apkUrl": "https://github.com/its-ash/moon-locator/releases/download/v1.0.5/moon-locator.apk",
+        "apkSize": 20592929,
+        "apkSha256": "0c79c0474ceb69b325c4ca153247e3cb23477bc5c03deb22203824ce5a9b51cf",
+        "sha256Url": "https://github.com/its-ash/moon-locator/releases/download/v1.0.5/moon-locator.apk.sha256"
       }
     },
     {
