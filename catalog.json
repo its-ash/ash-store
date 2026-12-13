@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-13T11:15:59Z",
+  "fetchedAt": "2026-12-13T11:16:37Z",
   "apps": [
     {
       "repo": "airscope",
@@ -1064,15 +1064,15 @@
         "listed": true
       },
       "release": {
-        "tag": "v1.0.2",
-        "notes": "**Full Changelog**: https://github.com/its-ash/udhaar/compare/v1.0.1...v1.0.2",
-        "publishedAt": "2026-11-26T15:23:36Z",
-        "htmlUrl": "https://github.com/its-ash/udhaar/releases/tag/v1.0.2",
+        "tag": "v1.0.3",
+        "notes": "**Full Changelog**: https://github.com/its-ash/udhaar/compare/v1.0.2...v1.0.3",
+        "publishedAt": "2026-12-13T11:16:24Z",
+        "htmlUrl": "https://github.com/its-ash/udhaar/releases/tag/v1.0.3",
         "apkName": "udhaar.apk",
-        "apkUrl": "https://github.com/its-ash/udhaar/releases/download/v1.0.2/udhaar.apk",
-        "apkSize": 54732092,
-        "apkSha256": "13d5a49b0d96eda4d0c8b9f9c160d38263bacf8506d54a3150ccf563713ea2e1",
-        "sha256Url": "https://github.com/its-ash/udhaar/releases/download/v1.0.2/udhaar.apk.sha256"
+        "apkUrl": "https://github.com/its-ash/udhaar/releases/download/v1.0.3/udhaar.apk",
+        "apkSize": 20091582,
+        "apkSha256": "67ca3d6009575cb49dc30f1ca3cd2a548f66d133b66d0622a025b5a21f9129f4",
+        "sha256Url": "https://github.com/its-ash/udhaar/releases/download/v1.0.3/udhaar.apk.sha256"
       }
     },
     {
