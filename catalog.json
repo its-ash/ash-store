@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-13T10:51:58Z",
+  "fetchedAt": "2026-12-13T10:54:28Z",
   "apps": [
     {
       "repo": "airscope",
@@ -368,15 +368,15 @@
         "listed": true
       },
       "release": {
-        "tag": "v1.0.5",
-        "notes": "**Full Changelog**: https://github.com/its-ash/hydra/compare/v1.0.4...v1.0.5",
-        "publishedAt": "2026-11-26T14:26:29Z",
-        "htmlUrl": "https://github.com/its-ash/hydra/releases/tag/v1.0.5",
+        "tag": "v1.0.6",
+        "notes": "**Full Changelog**: https://github.com/its-ash/hydra/compare/v1.0.5...v1.0.6",
+        "publishedAt": "2026-12-13T10:54:14Z",
+        "htmlUrl": "https://github.com/its-ash/hydra/releases/tag/v1.0.6",
         "apkName": "hydra.apk",
-        "apkUrl": "https://github.com/its-ash/hydra/releases/download/v1.0.5/hydra.apk",
-        "apkSize": 53519213,
-        "apkSha256": "47a03272d4ff97a1173091dc4be89843377236c513aabfa2434f55fdf83d6787",
-        "sha256Url": "https://github.com/its-ash/hydra/releases/download/v1.0.5/hydra.apk.sha256"
+        "apkUrl": "https://github.com/its-ash/hydra/releases/download/v1.0.6/hydra.apk",
+        "apkSize": 19632371,
+        "apkSha256": "5468e34fc69eec87a420e3a292e66748585fd8ba11dc091b1dd1786f1d3a5302",
+        "sha256Url": "https://github.com/its-ash/hydra/releases/download/v1.0.6/hydra.apk.sha256"
       }
     },
     {
