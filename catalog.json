@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-13T11:22:48Z",
+  "fetchedAt": "2026-12-13T11:25:27Z",
   "apps": [
     {
       "repo": "airscope",
@@ -281,15 +281,15 @@
         "listed": true
       },
       "release": {
-        "tag": "v0.1.7",
-        "notes": "**Full Changelog**: https://github.com/its-ash/filedrop/compare/v0.1.6...v0.1.7",
-        "publishedAt": "2026-11-26T14:43:20Z",
-        "htmlUrl": "https://github.com/its-ash/filedrop/releases/tag/v0.1.7",
+        "tag": "v0.1.8",
+        "notes": "**Full Changelog**: https://github.com/its-ash/filedrop/compare/v0.1.7...v0.1.8",
+        "publishedAt": "2026-12-13T11:25:06Z",
+        "htmlUrl": "https://github.com/its-ash/filedrop/releases/tag/v0.1.8",
         "apkName": "filedrop.apk",
-        "apkUrl": "https://github.com/its-ash/filedrop/releases/download/v0.1.7/filedrop.apk",
-        "apkSize": 77296192,
-        "apkSha256": "d44270acacbcefc818002a4d97dc0983e009d6fc8828a24dc41b6d845c46469e",
-        "sha256Url": "https://github.com/its-ash/filedrop/releases/download/v0.1.7/filedrop.apk.sha256"
+        "apkUrl": "https://github.com/its-ash/filedrop/releases/download/v0.1.8/filedrop.apk",
+        "apkSize": 47231530,
+        "apkSha256": "4a8b18d94385a273ae0c590d0160101499fb4eb3d3bc315f5f36cab2c12d1dcd",
+        "sha256Url": "https://github.com/its-ash/filedrop/releases/download/v0.1.8/filedrop.apk.sha256"
       }
     },
     {
