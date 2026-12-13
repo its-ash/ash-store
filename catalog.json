@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-13T11:19:49Z",
+  "fetchedAt": "2026-12-13T11:21:18Z",
   "apps": [
     {
       "repo": "airscope",
@@ -136,15 +136,15 @@
         "listed": true
       },
       "release": {
-        "tag": "v1.0.1",
-        "notes": "**Full Changelog**: https://github.com/its-ash/card/commits/v1.0.1",
-        "publishedAt": "2026-12-02T13:05:06Z",
-        "htmlUrl": "https://github.com/its-ash/card/releases/tag/v1.0.1",
+        "tag": "v1.0.2",
+        "notes": "**Full Changelog**: https://github.com/its-ash/card/compare/v1.0.1...v1.0.2",
+        "publishedAt": "2026-12-13T11:21:05Z",
+        "htmlUrl": "https://github.com/its-ash/card/releases/tag/v1.0.2",
         "apkName": "card.apk",
-        "apkUrl": "https://github.com/its-ash/card/releases/download/v1.0.1/card.apk",
-        "apkSize": 94355159,
-        "apkSha256": "2b48e8714e6b67b274ef7c5863ad397dbc0b31c97db66f3230bd0aeb1fc9c9a1",
-        "sha256Url": "https://github.com/its-ash/card/releases/download/v1.0.1/card.apk.sha256"
+        "apkUrl": "https://github.com/its-ash/card/releases/download/v1.0.2/card.apk",
+        "apkSize": 60882777,
+        "apkSha256": "2db0c911cbfa3577d24fd96006f3d5759ec8684ff6063e35478838a8c7fdd2d5",
+        "sha256Url": "https://github.com/its-ash/card/releases/download/v1.0.2/card.apk.sha256"
       }
     },
     {
