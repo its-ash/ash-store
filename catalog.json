@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-13T10:44:16Z",
+  "fetchedAt": "2026-12-13T10:46:12Z",
   "apps": [
     {
       "repo": "airscope",
@@ -20,15 +20,15 @@
         "listed": true
       },
       "release": {
-        "tag": "v1.0.3",
-        "notes": "**Full Changelog**: https://github.com/its-ash/airscope/compare/v1.0.2...v1.0.3",
-        "publishedAt": "2026-11-26T14:29:29Z",
-        "htmlUrl": "https://github.com/its-ash/airscope/releases/tag/v1.0.3",
+        "tag": "v1.0.4",
+        "notes": "**Full Changelog**: https://github.com/its-ash/airscope/compare/v1.0.3...v1.0.4",
+        "publishedAt": "2026-12-13T10:45:58Z",
+        "htmlUrl": "https://github.com/its-ash/airscope/releases/tag/v1.0.4",
         "apkName": "airscope.apk",
-        "apkUrl": "https://github.com/its-ash/airscope/releases/download/v1.0.3/airscope.apk",
-        "apkSize": 52475965,
-        "apkSha256": "28a5fd97bc4cca004eaf954b3d96039cc5ff20a03be28e5bf3f8850ea218ae99",
-        "sha256Url": "https://github.com/its-ash/airscope/releases/download/v1.0.3/airscope.apk.sha256"
+        "apkUrl": "https://github.com/its-ash/airscope/releases/download/v1.0.4/airscope.apk",
+        "apkSize": 19293635,
+        "apkSha256": "53d58921e635460c7909bc9ffcd3b44addcf7bf9913bee554a89f77cef137701",
+        "sha256Url": "https://github.com/its-ash/airscope/releases/download/v1.0.4/airscope.apk.sha256"
       }
     },
     {
