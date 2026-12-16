@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-15T16:18:13Z",
+  "fetchedAt": "2026-12-16T14:41:17Z",
   "apps": [
     {
       "repo": "airscope",
@@ -484,15 +484,15 @@
         "listed": true
       },
       "release": {
-        "tag": "v1.0.7",
-        "notes": "**Full Changelog**: https://github.com/its-ash/klick/compare/v1.0.6...v1.0.7",
-        "publishedAt": "2026-12-13T11:00:06Z",
-        "htmlUrl": "https://github.com/its-ash/klick/releases/tag/v1.0.7",
+        "tag": "v1.0.8",
+        "notes": "**Full Changelog**: https://github.com/its-ash/klick/compare/v1.0.7...v1.0.8",
+        "publishedAt": "2026-12-16T14:40:38Z",
+        "htmlUrl": "https://github.com/its-ash/klick/releases/tag/v1.0.8",
         "apkName": "klick.apk",
-        "apkUrl": "https://github.com/its-ash/klick/releases/download/v1.0.7/klick.apk",
-        "apkSize": 22319612,
-        "apkSha256": "6a3a79af579c73bd73487db1421e7cf8c2ffabc31f6fd5b9d001e2a307da4061",
-        "sha256Url": "https://github.com/its-ash/klick/releases/download/v1.0.7/klick.apk.sha256"
+        "apkUrl": "https://github.com/its-ash/klick/releases/download/v1.0.8/klick.apk",
+        "apkSize": 22350300,
+        "apkSha256": "c47a3eb8efa35e7478bd6f9bc0c676f47d1c3592e810f71ce28023261df60127",
+        "sha256Url": "https://github.com/its-ash/klick/releases/download/v1.0.8/klick.apk.sha256"
       }
     },
     {
