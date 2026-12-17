@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-17T05:30:50Z",
+  "fetchedAt": "2026-12-17T21:41:53Z",
   "apps": [
     {
       "repo": "airscope",
@@ -1079,7 +1079,7 @@
       "repo": "tunnl",
       "branch": "main",
       "htmlUrl": "https://github.com/its-ash/tunnl",
-      "stars": 0,
+      "stars": 1,
       "manifest": {
         "id": "tunnl",
         "name": "tunnl",
