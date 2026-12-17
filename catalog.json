@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-16T14:41:17Z",
+  "fetchedAt": "2026-12-17T04:51:13Z",
   "apps": [
     {
       "repo": "airscope",
@@ -1073,6 +1073,35 @@
         "apkSize": 18619383,
         "apkSha256": "8ff8b0eda652eb7d42bb4eb170a297979e8c9ace055ae2da1d33665f8e5d1db6",
         "sha256Url": "https://github.com/its-ash/tidy/releases/download/v1.0.6/tidy.apk.sha256"
+      }
+    },
+    {
+      "repo": "tunnl",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/tunnl",
+      "stars": 0,
+      "manifest": {
+        "id": "tunnl",
+        "name": "tunnl",
+        "package": "com.itsash.tunnl",
+        "tagline": "Fast, light OpenVPN client. Import any .ovpn profile and pick which apps use the VPN.",
+        "description": "tunnl connects to any OpenVPN server with the official OpenVPN 3 core, compiled to native code for 64-bit ARM. Import a .ovpn profile from your provider or your own server, or open one from Files, mail or chat. Send all your traffic through the VPN, only the apps you pick, or every app except the ones you pick. Packets go straight from Android's VPN interface to the native engine, so it is fast and uses little battery and memory, and nothing runs in Flutter while the VPN is on. It supports username and password logins, static and dynamic challenges, encrypted private keys, web sign-in, UDP and TCP, IPv6, the local network while connected, Android's Always-on VPN and kill switch, and a Quick Settings tile. Passwords are encrypted with a key from Android's key store. No account, no tracking, no ads.",
+        "category": "Privacy",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://tunnl.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.1",
+        "notes": "**Full Changelog**: https://github.com/its-ash/tunnl/commits/v1.0.1",
+        "publishedAt": "2026-12-17T04:50:58Z",
+        "htmlUrl": "https://github.com/its-ash/tunnl/releases/tag/v1.0.1",
+        "apkName": "tunnl.apk",
+        "apkUrl": "https://github.com/its-ash/tunnl/releases/download/v1.0.1/tunnl.apk",
+        "apkSize": 24454874,
+        "apkSha256": "f493d34974535690d66e317e2f648393270620719cd580f726508e378b83692e",
+        "sha256Url": "https://github.com/its-ash/tunnl/releases/download/v1.0.1/tunnl.apk.sha256"
       }
     },
     {
