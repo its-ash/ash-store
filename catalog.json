@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-17T05:00:51Z",
+  "fetchedAt": "2026-12-17T05:03:02Z",
   "apps": [
     {
       "repo": "airscope",
@@ -1093,15 +1093,15 @@
         "listed": true
       },
       "release": {
-        "tag": "v1.0.2",
-        "notes": "**Full Changelog**: https://github.com/its-ash/tunnl/compare/v1.0.1...v1.0.2",
-        "publishedAt": "2026-12-17T05:00:35Z",
-        "htmlUrl": "https://github.com/its-ash/tunnl/releases/tag/v1.0.2",
+        "tag": "v1.0.3",
+        "notes": "**Full Changelog**: https://github.com/its-ash/tunnl/compare/v1.0.2...v1.0.3",
+        "publishedAt": "2026-12-17T05:02:44Z",
+        "htmlUrl": "https://github.com/its-ash/tunnl/releases/tag/v1.0.3",
         "apkName": "tunnl.apk",
-        "apkUrl": "https://github.com/its-ash/tunnl/releases/download/v1.0.2/tunnl.apk",
-        "apkSize": 24456102,
-        "apkSha256": "3ee9288bb50095b943a59d6be7332939ea4cf9d928749a06d6a81961c831b969",
-        "sha256Url": "https://github.com/its-ash/tunnl/releases/download/v1.0.2/tunnl.apk.sha256"
+        "apkUrl": "https://github.com/its-ash/tunnl/releases/download/v1.0.3/tunnl.apk",
+        "apkSize": 24456106,
+        "apkSha256": "4e0bdde05a862ebc0b1433664b58e511e0818918f24d87fabc9752ddaf1f8f04",
+        "sha256Url": "https://github.com/its-ash/tunnl/releases/download/v1.0.3/tunnl.apk.sha256"
       }
     },
     {
