@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-25T04:11:25Z",
+  "fetchedAt": "2026-12-25T09:45:22Z",
   "apps": [
     {
       "repo": "airscope",
@@ -992,7 +992,7 @@
       "repo": "sruti",
       "branch": "main",
       "htmlUrl": "https://github.com/its-ash/sruti",
-      "stars": 0,
+      "stars": 1,
       "manifest": {
         "id": "sruti",
         "name": "Sruti",
@@ -1238,15 +1238,15 @@
         "listed": true
       },
       "release": {
-        "tag": "v1.0.5",
-        "notes": "**Full Changelog**: https://github.com/its-ash/workout.itsash.in/compare/v1.0.4...v1.0.5",
-        "publishedAt": "2026-12-13T11:26:13Z",
-        "htmlUrl": "https://github.com/its-ash/workout.itsash.in/releases/tag/v1.0.5",
+        "tag": "v1.0.6",
+        "notes": "**Full Changelog**: https://github.com/its-ash/workout.itsash.in/compare/v1.0.5...v1.0.6",
+        "publishedAt": "2026-12-25T09:45:00Z",
+        "htmlUrl": "https://github.com/its-ash/workout.itsash.in/releases/tag/v1.0.6",
         "apkName": "workout.apk",
-        "apkUrl": "https://github.com/its-ash/workout.itsash.in/releases/download/v1.0.5/workout.apk",
-        "apkSize": 30064925,
-        "apkSha256": "e6f25dda48a8d451dfdae8a8ac5364de374a4f36e033e0fe8e44c08467e0abc4",
-        "sha256Url": "https://github.com/its-ash/workout.itsash.in/releases/download/v1.0.5/workout.apk.sha256"
+        "apkUrl": "https://github.com/its-ash/workout.itsash.in/releases/download/v1.0.6/workout.apk",
+        "apkSize": 30261297,
+        "apkSha256": "da35c535d6417b65f914f2d26c39e0d412b5f56a1a4de6d2944f6c14dd87387b",
+        "sha256Url": "https://github.com/its-ash/workout.itsash.in/releases/download/v1.0.6/workout.apk.sha256"
       }
     }
   ]
