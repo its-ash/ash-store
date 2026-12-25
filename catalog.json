@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-25T09:45:22Z",
+  "fetchedAt": "2026-12-25T10:22:47Z",
   "apps": [
     {
       "repo": "airscope",
@@ -1238,15 +1238,15 @@
         "listed": true
       },
       "release": {
-        "tag": "v1.0.6",
-        "notes": "**Full Changelog**: https://github.com/its-ash/workout.itsash.in/compare/v1.0.5...v1.0.6",
-        "publishedAt": "2026-12-25T09:45:00Z",
-        "htmlUrl": "https://github.com/its-ash/workout.itsash.in/releases/tag/v1.0.6",
+        "tag": "v1.0.7",
+        "notes": "**Full Changelog**: https://github.com/its-ash/workout.itsash.in/compare/v1.0.6...v1.0.7",
+        "publishedAt": "2026-12-25T10:22:30Z",
+        "htmlUrl": "https://github.com/its-ash/workout.itsash.in/releases/tag/v1.0.7",
         "apkName": "workout.apk",
-        "apkUrl": "https://github.com/its-ash/workout.itsash.in/releases/download/v1.0.6/workout.apk",
-        "apkSize": 30261297,
-        "apkSha256": "da35c535d6417b65f914f2d26c39e0d412b5f56a1a4de6d2944f6c14dd87387b",
-        "sha256Url": "https://github.com/its-ash/workout.itsash.in/releases/download/v1.0.6/workout.apk.sha256"
+        "apkUrl": "https://github.com/its-ash/workout.itsash.in/releases/download/v1.0.7/workout.apk",
+        "apkSize": 30310449,
+        "apkSha256": "4b655f18a760edf934b039bbfbd39cf4c49d8b776a05413df78549a2ea71bb6b",
+        "sha256Url": "https://github.com/its-ash/workout.itsash.in/releases/download/v1.0.7/workout.apk.sha256"
       }
     }
   ]
