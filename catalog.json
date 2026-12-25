@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-17T21:41:53Z",
+  "fetchedAt": "2026-12-25T04:11:25Z",
   "apps": [
     {
       "repo": "airscope",
@@ -1021,7 +1021,7 @@
       "repo": "talkie",
       "branch": "main",
       "htmlUrl": "https://github.com/its-ash/talkie",
-      "stars": 0,
+      "stars": 1,
       "manifest": {
         "id": "talkie",
         "name": "Talkie",
